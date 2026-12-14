@@ -1,0 +1,31 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.css
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/data/*.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/bikes/*.webp
+  Cache-Control: public, max-age=604800
+
+/assets/bikes/thumbs/*.webp
+  Cache-Control: public, max-age=604800
+
+/assets/favicon.svg
+  Cache-Control: public, max-age=604800
+
+/assets/og-cover.jpg
+  Cache-Control: public, max-age=604800

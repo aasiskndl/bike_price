@@ -1,0 +1,353 @@
+/* =========================================================================
+   VIEW 2 EDITORIAL DESIGN LAYER (Strictly scoped to #specs-view)
+   Zero selectors outside #specs-view so View 1 & Garage Drawer remain untouched.
+   ========================================================================= */
+
+#specs-view {
+  overflow-x: clip;
+  background: #f4f4f2;
+}
+
+/* Chapter 01 — Kinetic Opening Hero refinements */
+#specs-view .hero-title {
+  font-kerning: none;
+  text-rendering: optimizeSpeed;
+}
+
+#specs-view .mode-box .segmented {
+  background: rgba(10, 14, 16, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+#specs-view .summary-dock {
+  background: rgba(255, 255, 255, 0.74);
+  border-top: 1px solid rgba(255, 255, 255, 0.68);
+  border-bottom: 1px solid rgba(29, 34, 43, 0.08);
+}
+
+/* Chapter 02 — Full-Bleed Sculptural Performance & Live Dyno Band */
+#specs-view > section[aria-labelledby="telemetry-heading"] {
+  position: relative;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: clamp(56px, 7vw, 92px) clamp(20px, 4vw, 48px);
+  color: #ffffff;
+  background: linear-gradient(160deg, var(--dark-card) 0%, var(--dark-card-deep) 100%);
+  overflow: hidden;
+  transition: background 0.45s ease;
+}
+
+#specs-view > section[aria-labelledby="telemetry-heading"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.16) 0,
+    rgba(255, 255, 255, 0.16) 1px,
+    transparent 1.6px
+  );
+  background-size: 32px 30px;
+  opacity: 0.32;
+}
+
+#specs-view > section[aria-labelledby="telemetry-heading"] > .section-title,
+#specs-view > section[aria-labelledby="telemetry-heading"] > .telemetry-grid {
+  position: relative;
+  z-index: 1;
+  max-width: 1240px;
+  margin-inline: auto;
+}
+
+#specs-view > section[aria-labelledby="telemetry-heading"] > .section-title {
+  color: #ffffff;
+  font-size: clamp(24px, 2.8vw, 32px);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+#specs-view .telemetry-grid {
+  margin-top: 26px;
+  grid-template-columns: 1.6fr 1fr;
+  gap: clamp(24px, 3vw, 40px);
+  align-items: stretch;
+}
+
+#specs-view .dyno-card {
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 4px clamp(20px, 3vw, 38px) 4px 0;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+#specs-view .dyno-card::before {
+  display: none;
+}
+
+#specs-view .dyno-head h3 {
+  font-size: 13px;
+  font-weight: 550;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+#specs-view .dyno-footnote {
+  margin-top: 12px;
+  color: rgba(255, 255, 255, 0.64);
+}
+
+#specs-view .telemetry-stack {
+  gap: 20px;
+}
+
+#specs-view .white-card {
+  background: rgba(255, 255, 255, 0.038);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 4px;
+  box-shadow: none;
+  padding: 20px 22px;
+  color: #ffffff;
+}
+
+#specs-view .white-card h3 {
+  font-size: 12px;
+  font-weight: 550;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+#specs-view .metric-val {
+  color: #ffffff;
+  font-size: clamp(24px, 2.4vw, 28px);
+}
+
+#specs-view .metric-sub {
+  color: rgba(255, 255, 255, 0.64);
+}
+
+/* Adapt SVG gauge strokes for the dark full-bleed band */
+#specs-view .gauge-svg path[stroke="#ebe9e5"] {
+  stroke: rgba(255, 255, 255, 0.15);
+}
+
+#specs-view .gauge-svg #gauge-arc {
+  stroke: var(--accent);
+}
+
+#specs-view .gauge-svg g[stroke="#c6c2ba"] {
+  stroke: rgba(255, 255, 255, 0.34);
+}
+
+#specs-view .gauge-svg line[stroke="#1d222b"] {
+  stroke: #ffffff;
+}
+
+#specs-view .gauge-svg circle[fill="#1d222b"] {
+  fill: #ffffff;
+}
+
+#specs-view .aid-chip {
+  padding: 7px 12px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 12px;
+}
+
+/* Chapter 03 — Open Architectural Specification Ledger */
+#specs-view > section[aria-labelledby="full-specs-heading"] {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: clamp(56px, 6vw, 88px) clamp(20px, 4vw, 48px) 16px;
+}
+
+#specs-view > section[aria-labelledby="full-specs-heading"] .section-title {
+  font-size: clamp(24px, 2.8vw, 32px);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+#specs-view .download-btn {
+  border-radius: 99px;
+  background: var(--white);
+  border: 1px solid rgba(29, 34, 43, 0.14);
+}
+
+#specs-view .specs-layout {
+  margin-top: 32px;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 56px);
+}
+
+#specs-view .specs-nav {
+  top: 76px;
+  gap: 2px;
+  padding-left: 0;
+  border-left: 1px solid rgba(29, 34, 43, 0.14);
+}
+
+#specs-view .specs-nav-link {
+  position: relative;
+  padding: 10px 12px 10px 16px;
+  border-radius: 0;
+  font-size: 12.5px;
+  font-weight: 460;
+  color: var(--muted);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+#specs-view .specs-nav-link::before {
+  content: "";
+  position: absolute;
+  left: -1.5px;
+  top: 8px;
+  bottom: 8px;
+  width: 2.5px;
+  height: auto;
+  border-radius: 2px;
+  background: transparent;
+  box-shadow: none;
+  transition: background-color 0.2s ease;
+}
+
+#specs-view .specs-nav-link.active {
+  background: transparent;
+  box-shadow: none;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+#specs-view .specs-nav-link.active::before {
+  background: var(--accent);
+  box-shadow: 0 0 0 1px rgba(29, 34, 43, 0.15);
+}
+
+#specs-view .specs-table-card {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+  gap: 36px;
+}
+
+#specs-view .specs-table-groups {
+  gap: 42px !important;
+}
+
+#specs-view .spec-group-title {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding-bottom: 0;
+  border-bottom: 0;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+#specs-view .spec-group-num {
+  font-size: clamp(28px, 2.8vw, 38px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  color: rgba(29, 34, 43, 0.22);
+  font-variant-numeric: tabular-nums;
+}
+
+#specs-view .spec-group-name {
+  color: var(--ink);
+}
+
+#specs-view .spec-group-rule {
+  height: 1px;
+  margin-top: 10px;
+  margin-bottom: 2px;
+  background: rgba(29, 34, 43, 0.18);
+  transform-origin: left center;
+}
+
+#specs-view .spec-row {
+  grid-template-columns: minmax(170px, 34%) minmax(0, 1fr);
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(29, 34, 43, 0.1);
+}
+
+#specs-view .verification-footer {
+  padding-top: 20px;
+  border-top: 1px solid rgba(29, 34, 43, 0.16);
+}
+
+/* Keep magnetic pills sharp on hover without layout jump */
+#specs-view #specs-back-btn,
+#specs-view #download-btn,
+#specs-view #open-compare-btn,
+#specs-view .mode-box .segmented-btn {
+  will-change: transform;
+}
+
+@media (max-width: 980px) {
+  #specs-view .telemetry-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  #specs-view .dyno-card {
+    padding: 0 0 24px 0;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  #specs-view .specs-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  #specs-view .specs-nav {
+    border-left: 0;
+    border-bottom: 1px solid rgba(29, 34, 43, 0.12);
+    background: rgba(244, 244, 242, 0.94);
+    padding: 8px 0;
+  }
+
+  #specs-view .specs-nav-link {
+    border-radius: 99px;
+    padding: 8px 14px;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(29, 34, 43, 0.08);
+  }
+
+  #specs-view .specs-nav-link::before {
+    display: none;
+  }
+
+  #specs-view .specs-nav-link.active {
+    background: var(--white);
+    border-color: rgba(29, 34, 43, 0.22);
+  }
+}
+
+@media (max-width: 767px) {
+  #specs-view > section[aria-labelledby="telemetry-heading"] {
+    padding: 44px 16px;
+  }
+
+  #specs-view > section[aria-labelledby="full-specs-heading"] {
+    padding: 44px 16px 12px;
+  }
+
+  #specs-view .spec-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}

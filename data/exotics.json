@@ -1,0 +1,1510 @@
+[
+  {
+    "slug": "kawasaki-ninja-h2r",
+    "id": "kawasaki-ninja-h2r",
+    "brand": "Kawasaki",
+    "model": "Ninja H2R",
+    "fullName": "Kawasaki Ninja H2R ABS",
+    "heroWord": "NINJA H2R",
+    "monogram": "KW",
+    "category": "exotics",
+    "featured": true,
+    "engineCategory": [
+      "inline-4",
+      "supercharged"
+    ],
+    "modelYear": 2027,
+    "marketSpec": "2027 US Spec (Closed-Course / Track Only)",
+    "streetLegal": false,
+    "livery": "Mirror Coated Spark Black",
+    "pageColor": "#1E3A2F",
+    "accentColor": "#7AE63E",
+    "image": "./assets/bikes/kawasaki-ninja-h2r.webp",
+    "priceDisplay": "$64,300",
+    "priceNote": "2027 US MSRP (Closed-Course / Track Only)",
+    "priceSortUsd": 64300,
+    "topSpeedKmh": 330,
+    "powerHp": 322,
+    "powerRpm": 14000,
+    "torqueNm": 164.7,
+    "torqueRpm": 12500,
+    "weightKg": 216,
+    "weightType": "Curb",
+    "seatHeightMm": 830,
+    "wheelbaseMm": 1450,
+    "engineLayout": "998 cc Supercharged",
+    "cooling": "Liquid",
+    "seatCapacity": "1 seat (Closed-Course / Track Only)",
+    "colorways": [
+      {
+        "id": "mirror-coated-matte-spark-black",
+        "name": "Mirror Coated Spark Black",
+        "swatchHex": "#2D3338",
+        "pageColor": "#1E3A2F",
+        "image": "./assets/bikes/kawasaki-ninja-h2r.webp"
+      }
+    ],
+    "rearTyreXRatio": 0.1573,
+    "frontTyreXRatio": 0.8549,
+    "heroMetrics": {
+      "power": {
+        "label": "Peak Power",
+        "metric": "322 hp @ 14,000 rpm",
+        "imperial": "322 hp @ 14,000 rpm"
+      },
+      "torque": {
+        "label": "Peak Torque",
+        "metric": "164.7 Nm @ 12.5k",
+        "imperial": "121.5 lb-ft @ 12.5k"
+      },
+      "weight": {
+        "label": "Curb Weight",
+        "metric": "216 kg",
+        "imperial": "476.3 lb"
+      },
+      "engineLayout": {
+        "label": "Engine Layout",
+        "metric": "998 cc Supercharged",
+        "imperial": "60.9 cu in Supercharged"
+      },
+      "cooling": {
+        "label": "Cooling",
+        "metric": "Liquid",
+        "imperial": "Liquid"
+      },
+      "sixth": {
+        "label": "Top Speed",
+        "metric": "330+ km/h",
+        "imperial": "205+ mph",
+        "note": "330+ km/h stock tested; 400 km/h closed-course record on prepped unit"
+      }
+    },
+    "engine": {
+      "type": "4-stroke, in-line 4-cylinder, DOHC, 16-valve, liquid-cooled with Kawasaki Supercharger",
+      "displacementCc": 998,
+      "boreMm": 76,
+      "strokeMm": 55,
+      "compressionRatio": "8.3:1",
+      "peakPowerHp": 322,
+      "peakPowerKw": 240.1,
+      "peakPowerPs": 326,
+      "peakPowerRpm": 14000,
+      "powerNote": "ISO 4106 w/ ram air (305.7 hp / 228 kW w/o ram air)",
+      "peakTorqueNm": 164.7,
+      "peakTorqueLbFt": 121.5,
+      "peakTorqueRpm": 12500,
+      "redlineRpm": null,
+      "redlineNote": "N/A (OEM unlisted)",
+      "fuelSystem": "DFI with 50 mm throttle bodies (4), dual injection, Kawasaki Supercharger",
+      "exhaust": "Full titanium racing exhaust (closed-course spec; non-catalytic)",
+      "transmission": "6-speed, return shift, dog-ring",
+      "clutch": "Assist & slipper hydraulic multiplate wet clutch (not detailed on US sheet)",
+      "finalDrive": "Sealed chain",
+      "cooling": "Liquid-cooled"
+    },
+    "performance": {
+      "topSpeedKmh": 330,
+      "topSpeedNote": "330+ km/h stock tested; 400 km/h closed-course record on prepped unit",
+      "zeroToHundredSec": null,
+      "zeroToHundredNote": "N/A (OEM unlisted)",
+      "fuelTankL": 17,
+      "wmtcLPer100km": null,
+      "estRangeKm": null,
+      "rangeLabel": "Track only \u2014 N/A",
+      "emissions": "Non-street-legal (closed-course only)"
+    },
+    "chassis": {
+      "frame": "Trellis, high-tensile steel, with swingarm mounting plate",
+      "frontSuspension": "43 mm inverted Kayaba AOS-II fork, adjustable rebound/compression, spring preload & top-out springs",
+      "frontTravelMm": 119,
+      "rearSuspension": "Uni-Trak with \u00d6hlins TTX36 gas-charged shock, piggyback reservoir, 30-way damping & 16-way preload",
+      "rearTravelMm": 135,
+      "steeringDamper": "\u00d6hlins Electronic Steering Damper",
+      "rakeDeg": 25.1,
+      "trailMm": 109.2
+    },
+    "brakesWheels": {
+      "frontBrakes": "Dual 330 mm semi-floating discs, radial-mount opposed 4-piston Brembo M50 Monobloc calipers, KIBS",
+      "rearBrakes": "Single 250 mm disc, opposed 2-piston caliper, KIBS",
+      "absSystem": "Kawasaki Intelligent anti-lock Brake System (KIBS)",
+      "frontWheel": "Cast aluminium (wheel dimensions N/A on US OEM sheet)",
+      "rearWheel": "Cast aluminium (wheel dimensions N/A on US OEM sheet)",
+      "frontTire": "Bridgestone V01F slick 120/60-17 (120/600 R17)",
+      "rearTire": "Bridgestone V01R slick 190/65-17 (190/650 R17)"
+    },
+    "dimensionsWeight": {
+      "lengthMm": 2070,
+      "widthMm": 850,
+      "heightMm": 1161,
+      "wheelbaseMm": 1450,
+      "seatHeightMm": 830,
+      "groundClearanceMm": 130,
+      "weightKg": 216,
+      "weightType": "Curb",
+      "dryWeightKg": 196,
+      "seatCapacity": "1 seat (Closed-Course / Track Only)"
+    },
+    "telemetry": {
+      "sourceNote": "Interpolated from OEM peak figures (322 hp @ 14,000 rpm; 164.7 Nm / 121.5 lb-ft @ 12,500 rpm)",
+      "maxRpm": 14500,
+      "peakPower": {
+        "hp": 322,
+        "rpm": 14000
+      },
+      "peakTorque": {
+        "nm": 164.7,
+        "rpm": 12500
+      },
+      "curvePoints": [
+        {
+          "rpm": 2000,
+          "hp": 32,
+          "nm": 84
+        },
+        {
+          "rpm": 4000,
+          "hp": 70,
+          "nm": 108
+        },
+        {
+          "rpm": 6000,
+          "hp": 118,
+          "nm": 128
+        },
+        {
+          "rpm": 8000,
+          "hp": 174,
+          "nm": 144
+        },
+        {
+          "rpm": 10000,
+          "hp": 235,
+          "nm": 156
+        },
+        {
+          "rpm": 12500,
+          "hp": 298,
+          "nm": 164.7
+        },
+        {
+          "rpm": 14000,
+          "hp": 322,
+          "nm": 159
+        },
+        {
+          "rpm": 14500,
+          "hp": 314,
+          "nm": 151
+        }
+      ]
+    },
+    "hotspots": [
+      {
+        "id": "engine",
+        "xPct": 50,
+        "yPct": 56,
+        "title": "Supercharged 998 cc Inline-4",
+        "specs": [
+          [
+            "Peak Power",
+            "322 hp @ 14,000 rpm (Ram Air)"
+          ],
+          [
+            "Peak Torque",
+            "121.5 lb-ft (164.7 Nm) @ 12,500 rpm"
+          ],
+          [
+            "Induction",
+            "Centrifugal Kawasaki Supercharger"
+          ],
+          [
+            "Compression",
+            "8.3:1"
+          ]
+        ]
+      },
+      {
+        "id": "suspension",
+        "xPct": 62,
+        "yPct": 45,
+        "title": "KYB AOS-II & \u00d6hlins TTX36",
+        "specs": [
+          [
+            "Front Fork",
+            "43 mm KYB AOS-II USD (4.7 in)"
+          ],
+          [
+            "Rear Shock",
+            "\u00d6hlins TTX36 Uni-Trak (5.3 in)"
+          ],
+          [
+            "Frame",
+            "High-tensile steel trellis"
+          ],
+          [
+            "Steering Damper",
+            "\u00d6hlins Electronic Steering Damper"
+          ]
+        ]
+      },
+      {
+        "id": "brakes",
+        "xPct": 70,
+        "yPct": 64,
+        "title": "Brembo M50 & Slicks",
+        "specs": [
+          [
+            "Front Calipers",
+            "Brembo M50 4-piston Monobloc"
+          ],
+          [
+            "Front Rotors",
+            "Dual 330 mm semi-floating discs"
+          ],
+          [
+            "Rear Brake",
+            "250 mm disc, 2-piston, KIBS"
+          ],
+          [
+            "Tires",
+            "120/60-17 V01F / 190/65-17 V01R slicks"
+          ]
+        ]
+      },
+      {
+        "id": "exhaust",
+        "xPct": 35,
+        "yPct": 70,
+        "title": "Aero Downforce & Track Package",
+        "specs": [
+          [
+            "Bodywork",
+            "Carbon fiber downforce winglets"
+          ],
+          [
+            "Finish",
+            "Mirror Coated Matte Spark Black"
+          ],
+          [
+            "Curb Weight",
+            "216.0 kg (476.3 lb)"
+          ],
+          [
+            "Est. Dry Weight",
+            "196.0 kg (432.2 lb)"
+          ]
+        ]
+      }
+    ],
+    "electronics": [
+      "Kawasaki Cornering Management Function (KCMF)",
+      "Kawasaki TRaction Control (KTRC)",
+      "Kawasaki Launch Control Mode (KLCM)",
+      "IMU-Enhanced Chassis Orientation Awareness",
+      "Kawasaki Intelligent anti-lock Brake System (KIBS)",
+      "Kawasaki Engine Brake Control (KEBC)",
+      "Kawasaki Quick Shifter (KQS) Up/Down",
+      "\u00d6hlins Electronic Steering Damper",
+      "Economical Riding Indicator"
+    ],
+    "verification": {
+      "modelYear": 2027,
+      "marketSpec": "2027 US Spec (Closed-Course / Track Only)",
+      "oemSourceUrl": "https://www.kawasaki.com/en-us/motorcycle/ninja/hypersport/ninja-h2r/2026-ninja-h2r-abs",
+      "secondarySourceUrl": "https://www.kawasaki.eu/en/Motorcycles/Hypersport/Ninja_H2R.html",
+      "notes": "Closed-course track-only model (non-street-legal). US OEM spec reports 322 hp @ 14,000 rpm, 121.5 lb-ft (164.7 Nm) @ 12,500 rpm, and 476.3 lb (216 kg) curb weight / 432.2 lb (196 kg) estimated dry weight. WMTC fuel consumption and top speed are unlisted by Kawasaki.",
+      "sources": [
+        "https://www.kawasaki.com/en-us/motorcycle/ninja/hypersport/ninja-h2r/2026-ninja-h2r-abs",
+        "https://www.kawasaki.eu/en/Motorcycles/Hypersport/Ninja_H2R.html"
+      ]
+    }
+  },
+  {
+    "slug": "ducati-superleggera-v4",
+    "id": "ducati-superleggera-v4",
+    "brand": "Ducati",
+    "model": "Superleggera V4",
+    "fullName": "Ducati Superleggera V4",
+    "heroWord": "SUPERLEGGERA V4",
+    "monogram": "DU",
+    "category": "exotics",
+    "featured": false,
+    "engineCategory": [
+      "v4"
+    ],
+    "modelYear": 2024,
+    "marketSpec": "Limited Edition (500 units, Street-Legal)",
+    "streetLegal": true,
+    "livery": "GP19 Carbon / Ducati Red",
+    "pageColor": "#8B1A1A",
+    "accentColor": "#FFE100",
+    "image": "./assets/bikes/ducati-superleggera-v4.webp",
+    "priceDisplay": "$100,000",
+    "priceNote": "Limited Edition (500 units) US MSRP",
+    "priceSortUsd": 100000,
+    "topSpeedKmh": 310,
+    "powerHp": 224,
+    "powerRpm": 15250,
+    "torqueNm": 116,
+    "torqueRpm": 11750,
+    "weightKg": 159,
+    "weightType": "Dry",
+    "seatHeightMm": 835,
+    "wheelbaseMm": 1480,
+    "engineLayout": "998 cc Desmo R V4",
+    "cooling": "Liquid",
+    "seatCapacity": "1 seat",
+    "colorways": [
+      {
+        "id": "gp19-carbon-red",
+        "name": "GP19 Carbon / Ducati Red",
+        "swatchHex": "#C41E22",
+        "pageColor": "#8B1A1A",
+        "image": "./assets/bikes/ducati-superleggera-v4.webp"
+      }
+    ],
+    "rearTyreXRatio": 0.158,
+    "frontTyreXRatio": 0.843,
+    "heroMetrics": {
+      "power": {
+        "label": "Peak Power",
+        "metric": "224 hp @ 15,250 rpm",
+        "imperial": "224 hp @ 15,250 rpm"
+      },
+      "torque": {
+        "label": "Peak Torque",
+        "metric": "116 Nm @ 11,750 rpm",
+        "imperial": "85.6 lb-ft @ 11.7k"
+      },
+      "weight": {
+        "label": "Dry Weight",
+        "metric": "159 kg",
+        "imperial": "350.5 lb"
+      },
+      "engineLayout": {
+        "label": "Engine Layout",
+        "metric": "998 cc Desmo R V4",
+        "imperial": "60.9 cu in Desmo R"
+      },
+      "cooling": {
+        "label": "Cooling",
+        "metric": "Liquid",
+        "imperial": "Liquid"
+      },
+      "sixth": {
+        "label": "Top Speed",
+        "metric": "310+ km/h",
+        "imperial": "193+ mph",
+        "note": "Homologated street (234 hp / 152.2 kg w/ race kit)"
+      }
+    },
+    "engine": {
+      "type": "Desmosedici Stradale R 90° V4, counter-rotating crankshaft, Desmodromic timing, titanium valves/rods",
+      "displacementCc": 998,
+      "boreMm": 81.0,
+      "strokeMm": 48.4,
+      "compressionRatio": "14.0:1",
+      "peakPowerHp": 224,
+      "peakPowerKw": 165,
+      "peakPowerPs": 224,
+      "peakPowerRpm": 15250,
+      "powerNote": "224 hp @ 15,250 rpm road trim (234 hp @ 15,500 rpm w/ Akrapovic racing kit)",
+      "peakTorqueNm": 116,
+      "peakTorqueLbFt": 85.6,
+      "peakTorqueRpm": 11750,
+      "redlineRpm": 16500,
+      "redlineNote": "16,500 rpm (6th gear) / 16,000 rpm gears 1–5",
+      "fuelSystem": "Electronic fuel injection, twin injectors per cylinder, Ride-by-Wire elliptical throttle bodies",
+      "exhaust": "4-2-1-2 titanium Akrapovic homologated exhaust (full track Akrapovic included)",
+      "transmission": "6-speed Ducati Racing Gearbox w/ Ducati Quick Shift (DQS) Up/Down EVO 2",
+      "clutch": "Hydraulically controlled STM EVO-SBK dry slipper clutch",
+      "finalDrive": "Chain 520",
+      "cooling": "Liquid-cooled"
+    },
+    "performance": {
+      "topSpeedKmh": 310,
+      "topSpeedNote": "310+ km/h (193+ mph) homologated / track-kit capability",
+      "zeroToHundredSec": null,
+      "zeroToHundredNote": "N/A (OEM unlisted)",
+      "fuelTankL": 16.0,
+      "wmtcLPer100km": null,
+      "estRangeKm": null,
+      "rangeLabel": "WMTC unlisted (16.0 L tank)",
+      "emissions": "Euro 4 / Collector Series"
+    },
+    "chassis": {
+      "frame": "Full carbon-fiber load-bearing Front Frame, carbon rear subframe & carbon bodywork",
+      "frontSuspension": "43 mm Öhlins NPX25/30 pressurized USD fork w/ TiN treatment & billet bottoms",
+      "frontTravelMm": 125,
+      "rearSuspension": "Full carbon-fiber single-sided swingarm w/ Öhlins TTX36 shock & titanium spring",
+      "rearTravelMm": 130,
+      "steeringDamper": "Öhlins adjustable steering damper",
+      "rakeDeg": 24.5,
+      "trailMm": 100.0
+    },
+    "brakesWheels": {
+      "frontBrakes": "Dual 330 mm semi-floating discs, Brembo Stylema R 4-piston monobloc calipers & MCS 19.21 pump",
+      "rearBrakes": "Single 245 mm disc, 2-piston caliper",
+      "absSystem": "Bosch Cornering ABS EVO",
+      "frontWheel": "BST 5-split-spoke carbon fiber, 3.50\" × 17\"",
+      "rearWheel": "BST 5-split-spoke carbon fiber, 6.00\" × 17\"",
+      "frontTire": "Pirelli Diablo Supercorsa SP 120/70 ZR17",
+      "rearTire": "Pirelli Diablo Supercorsa SP 200/60 ZR17"
+    },
+    "dimensionsWeight": {
+      "lengthMm": null,
+      "widthMm": null,
+      "heightMm": null,
+      "wheelbaseMm": 1480,
+      "seatHeightMm": 835,
+      "groundClearanceMm": null,
+      "weightKg": 159,
+      "weightType": "Dry",
+      "dryWeightKg": 159,
+      "seatCapacity": "1 seat"
+    },
+    "telemetry": {
+      "sourceNote": "Interpolated from OEM peak figures (224 hp @ 15,250 rpm; 116 Nm @ 11,750 rpm)",
+      "maxRpm": 16500,
+      "peakPower": {
+        "hp": 224,
+        "rpm": 15250
+      },
+      "peakTorque": {
+        "nm": 116,
+        "rpm": 11750
+      },
+      "curvePoints": [
+        { "rpm": 2000, "hp": 21, "nm": 57 },
+        { "rpm": 4000, "hp": 47, "nm": 76 },
+        { "rpm": 6000, "hp": 77, "nm": 88 },
+        { "rpm": 8000, "hp": 114, "nm": 99 },
+        { "rpm": 10000, "hp": 154, "nm": 108 },
+        { "rpm": 11750, "hp": 188, "nm": 116 },
+        { "rpm": 13500, "hp": 211, "nm": 110 },
+        { "rpm": 15250, "hp": 224, "nm": 103 },
+        { "rpm": 16500, "hp": 214, "nm": 92 }
+      ]
+    },
+    "hotspots": [
+      {
+        "id": "engine",
+        "xPct": 50,
+        "yPct": 57,
+        "title": "998 cc Carbon-Chassis Desmo R V4",
+        "specs": [
+          ["Peak Power", "224 hp (234 hp race kit)"],
+          ["Peak Torque", "116 Nm (119 Nm race kit)"],
+          ["Dry Weight", "159 kg (152.2 kg race kit)"],
+          ["Redline", "16,500 rpm + dry slipper clutch"]
+        ]
+      },
+      {
+        "id": "suspension",
+        "xPct": 64,
+        "yPct": 44,
+        "title": "Carbon Frame & Öhlins Ti-Spring",
+        "specs": [
+          ["Frame/Swingarm", "100% Carbon Front Frame & SSSA"],
+          ["Front Fork", "Öhlins NPX25/30 pressurized TiN"],
+          ["Rear Shock", "Öhlins TTX36 w/ Ti spring (130 mm)"],
+          ["Wheels", "BST full carbon fiber 17-in"]
+        ]
+      },
+      {
+        "id": "brakes",
+        "xPct": 72,
+        "yPct": 65,
+        "title": "Brembo Stylema R & MCS 19.21",
+        "specs": [
+          ["Front Calipers", "Brembo Stylema R ventilated 4-p"],
+          ["Master Cyl.", "Brembo MCS 19.21 w/ remote adj."],
+          ["Front Rotors", "Dual 330 mm semi-floating discs"],
+          ["Electronics", "Bosch Cornering ABS EVO"]
+        ]
+      },
+      {
+        "id": "exhaust",
+        "xPct": 34,
+        "yPct": 70,
+        "title": "50 kg Biplane Aero & 500 Units",
+        "specs": [
+          ["Downforce", "50 kg @ 270 km/h (GP16 biplane)"],
+          ["Exhaust", "Akrapovic titanium (road + track)"],
+          ["Production", "500 numbered units globally"],
+          ["Wheelbase", "1,480 mm (835 mm seat)"]
+        ]
+      }
+    ],
+    "electronics": [
+      "Ducati Traction Control (DTC) EVO 2",
+      "Ducati Wheelie Control (DWC) EVO",
+      "Ducati Slide Control (DSC) & Engine Brake EVO",
+      "Bosch Cornering ABS EVO",
+      "Ducati Power Launch (DPL) & Pit Limiter",
+      "Ducati Quick Shift (DQS) Up/Down EVO 2",
+      "Ducati Data Analyser+ (DDA+) w/ GPS",
+      "5-in TFT Display & Race Telemetry"
+    ],
+    "verification": {
+      "modelYear": 2024,
+      "marketSpec": "Global Homologated (500 numbered units)",
+      "oemSourceUrl": "https://www.ducati.com/us/en/bikes/panigale/superleggera-v4",
+      "secondarySourceUrl": "https://www.ducati.com/gb/en/bikes/panigale/superleggera-v4",
+      "notes": "Ducati Superleggera V4 ($100,000 US MSRP, 500 units). World's only street-legal bike with full carbon-fiber frame, swingarm, subframe, and wheels; 159 kg dry / 224 hp road (152.2 kg / 234 hp with racing kit).",
+      "sources": [
+        "https://www.ducati.com/us/en/bikes/panigale/superleggera-v4",
+        "https://www.ducati.com/gb/en/bikes/panigale/superleggera-v4"
+      ]
+    }
+  },
+  {
+    "slug": "aston-martin-amb-001-pro",
+    "id": "aston-martin-amb-001-pro",
+    "brand": "Aston Martin",
+    "model": "AMB 001 Pro",
+    "fullName": "Aston Martin AMB 001 Pro",
+    "heroWord": "AMB 001 PRO",
+    "monogram": "AM",
+    "category": "exotics",
+    "featured": false,
+    "engineCategory": [
+      "turbo",
+      "v-twin"
+    ],
+    "modelYear": 2025,
+    "marketSpec": "Track-Only Limited Edition (88 units)",
+    "streetLegal": false,
+    "livery": "Aston Martin Verdant Jade / Exposed Carbon",
+    "pageColor": "#163D32",
+    "accentColor": "#FFE100",
+    "image": "./assets/bikes/aston-martin-amb-001-pro.webp",
+    "priceDisplay": "€148,900",
+    "priceNote": "Track-Only Limited Edition (88 units, ex-tax)",
+    "priceSortUsd": 162000,
+    "topSpeedKmh": 300,
+    "powerHp": 225,
+    "powerRpm": 10500,
+    "torqueNm": 160,
+    "torqueRpm": 6000,
+    "weightKg": 175,
+    "weightType": "Dry",
+    "seatHeightMm": 830,
+    "wheelbaseMm": 1461,
+    "engineLayout": "997 cc Turbo V-Twin",
+    "cooling": "Liquid",
+    "seatCapacity": "1 seat (Track Only)",
+    "colorways": [
+      {
+        "id": "verdant-jade-carbon",
+        "name": "Aston Martin Verdant Jade / Exposed Carbon",
+        "swatchHex": "#1E5B47",
+        "pageColor": "#163D32",
+        "image": "./assets/bikes/aston-martin-amb-001-pro.webp"
+      }
+    ],
+    "rearTyreXRatio": 0.1569,
+    "frontTyreXRatio": 0.8566,
+    "heroMetrics": {
+      "power": {
+        "label": "Peak Power",
+        "metric": "225 hp @ 10,500 rpm",
+        "imperial": "225 hp @ 10,500 rpm"
+      },
+      "torque": {
+        "label": "Peak Torque",
+        "metric": "160 Nm @ 6,000 rpm",
+        "imperial": "118.0 lb-ft @ 6k rpm"
+      },
+      "weight": {
+        "label": "Dry Weight",
+        "metric": "175 kg",
+        "imperial": "385.8 lb"
+      },
+      "engineLayout": {
+        "label": "Engine Layout",
+        "metric": "997 cc Turbo V-Twin",
+        "imperial": "60.8 cu in Turbo V2"
+      },
+      "cooling": {
+        "label": "Cooling",
+        "metric": "Liquid",
+        "imperial": "Liquid"
+      },
+      "sixth": {
+        "label": "Top Speed",
+        "metric": "300+ km/h",
+        "imperial": "186+ mph",
+        "note": "Closed-course track-only hyperbike (88 units)"
+      }
+    },
+    "engine": {
+      "type": "997 cc liquid-cooled 88° DOHC V-Twin w/ intercooled Garrett turbocharger & CNC billet crankcase",
+      "displacementCc": 997,
+      "boreMm": 94.0,
+      "strokeMm": 71.8,
+      "compressionRatio": "9.0:1",
+      "peakPowerHp": 225,
+      "peakPowerKw": 165.5,
+      "peakPowerPs": 228,
+      "peakPowerRpm": 10500,
+      "powerNote": "225 hp @ 10,500 rpm w/ 1.0 bar intercooled boost (1.28 hp/kg dry power-to-weight)",
+      "peakTorqueNm": 160,
+      "peakTorqueLbFt": 118.0,
+      "peakTorqueRpm": 6000,
+      "redlineRpm": 11000,
+      "redlineNote": "11,000 rpm track calibration",
+      "fuelSystem": "Synerject electronic injection w/ intercooled low-inertia Garrett turbocharger (1.0 bar)",
+      "exhaust": "Inconel / titanium turbo-back track exhaust",
+      "transmission": "6-speed cassette-type gearbox",
+      "clutch": "Multiplate oil-bath hydraulic APTC slipper clutch",
+      "finalDrive": "Chain",
+      "cooling": "Liquid-cooled w/ charge-air intercooler & semi-dry sump"
+    },
+    "performance": {
+      "topSpeedKmh": 300,
+      "topSpeedNote": "300+ km/h (186+ mph) closed-course track-only",
+      "zeroToHundredSec": null,
+      "zeroToHundredNote": "N/A (Track-Only unlisted)",
+      "fuelTankL": 14.0,
+      "wmtcLPer100km": null,
+      "estRangeKm": null,
+      "rangeLabel": "Track only — 14.0 L tank",
+      "emissions": "Track Only (Non-homologated)"
+    },
+    "chassis": {
+      "frame": "CNC-machined aluminium backbone chassis using billet crankcase as structural member + carbon subframes",
+      "frontSuspension": "Fior-type CNC aluminium articulated double-wishbone fork w/ adjustable Donerre monoshock",
+      "frontTravelMm": 112,
+      "rearSuspension": "CNC-machined aluminium swingarm w/ progressive link & adjustable Donerre monoshock",
+      "rearTravelMm": 124,
+      "steeringDamper": "Integrated Fior geometry stabilization",
+      "rakeDeg": 23.9,
+      "trailMm": 102.0
+    },
+    "brakesWheels": {
+      "frontBrakes": "Dual 320 mm stainless steel discs, 4-piston radial-mount calipers",
+      "rearBrakes": "Single 230 mm stainless steel disc, 2-piston caliper",
+      "absSystem": "Non-ABS track braking setup",
+      "frontWheel": "Ultra-lightweight 10-spoke carbon fiber, 3.50\" × 17\"",
+      "rearWheel": "Carbon fiber aero disc wheel, 6.00\" × 17\"",
+      "frontTire": "120/70 ZR17",
+      "rearTire": "200/55 ZR17"
+    },
+    "dimensionsWeight": {
+      "lengthMm": null,
+      "widthMm": null,
+      "heightMm": null,
+      "wheelbaseMm": 1461,
+      "seatHeightMm": 830,
+      "groundClearanceMm": null,
+      "weightKg": 175,
+      "weightType": "Dry",
+      "dryWeightKg": 175,
+      "seatCapacity": "1 seat (Track Only)"
+    },
+    "telemetry": {
+      "sourceNote": "Interpolated from OEM peak figures (225 hp @ 10,500 rpm; 160 Nm @ 6,000 rpm)",
+      "maxRpm": 11000,
+      "peakPower": {
+        "hp": 225,
+        "rpm": 10500
+      },
+      "peakTorque": {
+        "nm": 160,
+        "rpm": 6000
+      },
+      "curvePoints": [
+        { "rpm": 2000, "hp": 36, "nm": 120 },
+        { "rpm": 4000, "hp": 84, "nm": 145 },
+        { "rpm": 6000, "hp": 135, "nm": 160 },
+        { "rpm": 8000, "hp": 182, "nm": 156 },
+        { "rpm": 9500, "hp": 212, "nm": 152 },
+        { "rpm": 10500, "hp": 225, "nm": 146 },
+        { "rpm": 11000, "hp": 219, "nm": 136 }
+      ]
+    },
+    "hotspots": [
+      {
+        "id": "engine",
+        "xPct": 50,
+        "yPct": 57,
+        "title": "997 cc Turbocharged Billet V-Twin",
+        "specs": [
+          ["Peak Power", "225 hp @ 10,500 rpm"],
+          ["Peak Torque", "160 Nm @ 6,000 rpm"],
+          ["Induction", "Intercooled Garrett turbo (1.0 bar)"],
+          ["Crankcase", "CNC-machined solid billet alloy"]
+        ]
+      },
+      {
+        "id": "suspension",
+        "xPct": 64,
+        "yPct": 44,
+        "title": "Fior CNC Wishbone & Donerre",
+        "specs": [
+          ["Front Fork", "Fior CNC twin-link (112 mm)"],
+          ["Rear Shock", "Donerre progressive (124 mm)"],
+          ["Wheels", "Carbon 10-spoke F / Carbon disc R"],
+          ["Dry Weight", "175 kg (1.28 hp/kg ratio)"]
+        ]
+      },
+      {
+        "id": "brakes",
+        "xPct": 72,
+        "yPct": 65,
+        "title": "Track Radial Braking & Carbon Wheels",
+        "specs": [
+          ["Front Calipers", "4-piston radial calipers"],
+          ["Front Rotors", "Dual 320 mm stainless discs"],
+          ["Rear Brake", "230 mm disc, 2-piston caliper"],
+          ["Tires", "120/70 & 200/55 ZR17"]
+        ]
+      },
+      {
+        "id": "exhaust",
+        "xPct": 34,
+        "yPct": 69,
+        "title": "Valkyrie AMR Pro Aero & 88 Units",
+        "specs": [
+          ["Aerodynamics", "Fixed front cowl, fins & rear fin"],
+          ["Production", "88 hand-built units (Toulouse)"],
+          ["Wheelbase", "1,461 mm (830 mm seat)"],
+          ["Legal Status", "Closed-course track only"]
+        ]
+      }
+    ],
+    "electronics": [
+      "Full Track-Spec Synerject ECU Mapping",
+      "Boost Pressure & Wastegate Control",
+      "Race Traction & Anti-Wheelie Calibration",
+      "Valkyrie AMR Pro Fixed Downforce Aero Package",
+      "Carbon-Fiber Telemetry Fin & Billet Cockpit"
+    ],
+    "verification": {
+      "modelYear": 2025,
+      "marketSpec": "Track-Only Global Limited Run (88 units)",
+      "oemSourceUrl": "https://www.brough-superior-motorcycles.com/en/models/amb-001-pro",
+      "secondarySourceUrl": "https://www.astonmartin.com/en/our-world/news/2022/11/8/aston-martin-and-brough-superior-reveal-track-only-amb-001-pro-superbike",
+      "notes": "Aston Martin & Brough Superior AMB 001 Pro (€148,900 ex-tax, 88 units). Track-only 997 cc turbocharged V-twin with CNC billet crankcase and Valkyrie AMR Pro aerodynamics; 225 hp @ 10,500 rpm, 160 Nm @ 6,000 rpm, 175 kg dry weight.",
+      "sources": [
+        "https://www.brough-superior-motorcycles.com/en/models/amb-001-pro",
+        "https://www.astonmartin.com/en/our-world/news/2022/11/8/aston-martin-and-brough-superior-reveal-track-only-amb-001-pro-superbike"
+      ]
+    }
+  },
+  {
+    "slug": "aprilia-rsv4-x-ex3ma",
+    "id": "aprilia-rsv4-x-ex3ma",
+    "brand": "Aprilia",
+    "model": "RSV4 X ex3ma",
+    "fullName": "Aprilia RSV4 X ex3ma",
+    "heroWord": "RSV4 X EX3MA",
+    "monogram": "AP",
+    "category": "exotics",
+    "featured": false,
+    "engineCategory": [
+      "v4"
+    ],
+    "modelYear": 2025,
+    "marketSpec": "Factory Works Track-Only (30 units)",
+    "streetLegal": false,
+    "livery": "Perla Nera / Exposed MotoGP Carbon",
+    "pageColor": "#2B242B",
+    "accentColor": "#FFE100",
+    "image": "./assets/bikes/aprilia-rsv4-x-ex3ma.webp",
+    "priceDisplay": "€80,000 (ex-VAT)",
+    "priceNote": "Track-Only Factory Works (30 units)",
+    "priceSortUsd": 87000,
+    "topSpeedKmh": 315,
+    "powerHp": 230,
+    "powerRpm": 13500,
+    "torqueNm": 131,
+    "torqueRpm": 11000,
+    "weightKg": 165,
+    "weightType": "Dry",
+    "seatHeightMm": 845,
+    "wheelbaseMm": 1435,
+    "engineLayout": "1,099 cc Factory Works V4",
+    "cooling": "Liquid",
+    "seatCapacity": "1 seat (Track Only)",
+    "colorways": [
+      {
+        "id": "perla-nera-carbon",
+        "name": "Perla Nera / Exposed MotoGP Carbon",
+        "swatchHex": "#302830",
+        "pageColor": "#2B242B",
+        "image": "./assets/bikes/aprilia-rsv4-x-ex3ma.webp"
+      }
+    ],
+    "rearTyreXRatio": 0.1596,
+    "frontTyreXRatio": 0.8513,
+    "heroMetrics": {
+      "power": {
+        "label": "Peak Power",
+        "metric": "230 hp @ 13,500 rpm",
+        "imperial": "230 hp @ 13,500 rpm"
+      },
+      "torque": {
+        "label": "Peak Torque",
+        "metric": "131 Nm @ 11,000 rpm",
+        "imperial": "96.6 lb-ft @ 11k rpm"
+      },
+      "weight": {
+        "label": "Dry Weight",
+        "metric": "165 kg",
+        "imperial": "363.8 lb"
+      },
+      "engineLayout": {
+        "label": "Engine Layout",
+        "metric": "1,099 cc Factory V4",
+        "imperial": "67.1 cu in Factory V4"
+      },
+      "cooling": {
+        "label": "Cooling",
+        "metric": "Liquid",
+        "imperial": "Liquid"
+      },
+      "sixth": {
+        "label": "Top Speed",
+        "metric": "315+ km/h",
+        "imperial": "196+ mph",
+        "note": "MotoGP ground-effect carbon aero (30 units)"
+      }
+    },
+    "engine": {
+      "type": "Aprilia Racing 65° V4, 4-stroke, liquid-cooled, DOHC, high-compression race calibration",
+      "displacementCc": 1099,
+      "boreMm": 81.0,
+      "strokeMm": 53.3,
+      "compressionRatio": "13.6:1",
+      "peakPowerHp": 230,
+      "peakPowerKw": 169.2,
+      "peakPowerPs": 230,
+      "peakPowerRpm": 13500,
+      "powerNote": "230 hp @ 13,500 rpm at crankshaft (Aprilia Racing Factory Works build)",
+      "peakTorqueNm": 131,
+      "peakTorqueLbFt": 96.6,
+      "peakTorqueRpm": 11000,
+      "redlineRpm": 14000,
+      "redlineNote": "14,000 rpm Aprilia Racing APX limit",
+      "fuelSystem": "Race Ride-by-Wire w/ Sprint Filter MotoGP air filter & titanium velocity stacks",
+      "exhaust": "SC-Project full titanium MotoGP replica exhaust",
+      "transmission": "6-speed cassette gearbox w/ race quickshifter & adjustable final gearing",
+      "clutch": "Multiplate STM race slipper dry/oil clutch",
+      "finalDrive": "520 race chain (PBR lightweight sprockets)",
+      "cooling": "Liquid-cooled w/ oversized Taleo race radiator"
+    },
+    "performance": {
+      "topSpeedKmh": 315,
+      "topSpeedNote": "315+ km/h (196+ mph) closed-course track-only",
+      "zeroToHundredSec": null,
+      "zeroToHundredNote": "N/A (Track-Only unlisted)",
+      "fuelTankL": 18.5,
+      "wmtcLPer100km": null,
+      "estRangeKm": null,
+      "rangeLabel": "Track only — 18.5 L tank",
+      "emissions": "Track Only (APX Race ECU)"
+    },
+    "chassis": {
+      "frame": "Twin-spar aluminium frame w/ PAN Compositi MotoGP ground-effect carbon-fiber fairings",
+      "frontSuspension": "Pressurized Öhlins FKR USD fork w/ dedicated track internals",
+      "frontTravelMm": 120,
+      "rearSuspension": "Öhlins TTX monoshock w/ MotoGP mechanically managed piggyback & swingarm linkage",
+      "rearTravelMm": 130,
+      "steeringDamper": "Öhlins adjustable steering damper",
+      "rakeDeg": 24.5,
+      "trailMm": 103.0
+    },
+    "brakesWheels": {
+      "frontBrakes": "Dual 330 mm Brembo T-Drive discs, Brembo GP4-MS billet monobloc calipers, Z04 pads & PR19x16 pump",
+      "rearBrakes": "220 mm disc, Brembo nickel-plated 2-piston caliper",
+      "absSystem": "Non-ABS MotoGP direct hydraulic circuit",
+      "frontWheel": "Carbon-fiber 17-in race wheel",
+      "rearWheel": "Carbon-fiber 17-in race wheel",
+      "frontTire": "Pirelli Diablo Superbike slick 120/70 R17",
+      "rearTire": "Pirelli Diablo Superbike slick 200/65 R17"
+    },
+    "dimensionsWeight": {
+      "lengthMm": null,
+      "widthMm": null,
+      "heightMm": null,
+      "wheelbaseMm": 1435,
+      "seatHeightMm": 845,
+      "groundClearanceMm": null,
+      "weightKg": 165,
+      "weightType": "Dry",
+      "dryWeightKg": 165,
+      "seatCapacity": "1 seat (Track Only)"
+    },
+    "telemetry": {
+      "sourceNote": "Interpolated from OEM peak figures (230 hp @ 13,500 rpm; 131 Nm @ 11,000 rpm)",
+      "maxRpm": 14000,
+      "peakPower": {
+        "hp": 230,
+        "rpm": 13500
+      },
+      "peakTorque": {
+        "nm": 131,
+        "rpm": 11000
+      },
+      "curvePoints": [
+        { "rpm": 2000, "hp": 24, "nm": 70 },
+        { "rpm": 4000, "hp": 57, "nm": 94 },
+        { "rpm": 6000, "hp": 96, "nm": 109 },
+        { "rpm": 8000, "hp": 140, "nm": 120 },
+        { "rpm": 10000, "hp": 186, "nm": 128 },
+        { "rpm": 11000, "hp": 208, "nm": 131 },
+        { "rpm": 12500, "hp": 225, "nm": 126 },
+        { "rpm": 13500, "hp": 230, "nm": 120 },
+        { "rpm": 14000, "hp": 223, "nm": 112 }
+      ]
+    },
+    "hotspots": [
+      {
+        "id": "engine",
+        "xPct": 50,
+        "yPct": 57,
+        "title": "1,099 cc Factory Works Race V4",
+        "specs": [
+          ["Peak Power", "230 hp @ 13,500 rpm"],
+          ["Peak Torque", "131 Nm @ 11,000 rpm"],
+          ["ECU Suite", "Aprilia Racing APX telemetry"],
+          ["Exhaust", "SC-Project full titanium MotoGP"]
+        ]
+      },
+      {
+        "id": "suspension",
+        "xPct": 64,
+        "yPct": 44,
+        "title": "Öhlins FKR & TTX MotoGP Chassis",
+        "specs": [
+          ["Front Fork", "Öhlins FKR pressurized track fork"],
+          ["Rear Shock", "Öhlins TTX piggyback w/ linkage"],
+          ["Dry Weight", "165 kg (carbon wheels + bodywork)"],
+          ["Yoke", "CNC billet numbered top clamp"]
+        ]
+      },
+      {
+        "id": "brakes",
+        "xPct": 72,
+        "yPct": 65,
+        "title": "Brembo GP4-MS & T-Drive Rotors",
+        "specs": [
+          ["Front Calipers", "Brembo GP4-MS billet + Z04 pads"],
+          ["Front Rotors", "Dual 330 mm Brembo T-Drive"],
+          ["Master Cyl.", "Brembo PR19x16 radial pump"],
+          ["Slicks", "Pirelli Superbike 120/70 & 200/65"]
+        ]
+      },
+      {
+        "id": "exhaust",
+        "xPct": 34,
+        "yPct": 69,
+        "title": "RS-GP Ground-Effect Aerodynamics",
+        "specs": [
+          ["Front Wing", "550 mm carbon MotoGP biplane"],
+          ["Ground Effect", "Cornering stepped side fairings"],
+          ["Swingarm Fin", "Carbon under-seat spoon spoiler"],
+          ["Production", "30 numbered units globally"]
+        ]
+      }
+    ],
+    "electronics": [
+      "Aprilia Racing APX Telemetry & ECU Suite",
+      "Gear-by-Gear Corner-Specific Engine Braking & TC",
+      "Track Anti-Wheelie & Launch Control",
+      "GPS Lap Timer & Included Yashi Tuning Laptop",
+      "Jetprime CNC Race Handlebar Switchgear",
+      "Carbon Ground-Effect RS-GP Aerodynamics"
+    ],
+    "verification": {
+      "modelYear": 2025,
+      "marketSpec": "Factory Works Track-Only (30 units)",
+      "oemSourceUrl": "https://www.aprilia.com/en_EN/aprilia-world/racing/aprilia-rsv4-x-ex3ma/",
+      "secondarySourceUrl": "https://www.aprilia.com/us_EN/aprilia-world/racing/aprilia-rsv4-x-ex3ma/",
+      "notes": "Aprilia RSV4 X ex3ma (€80,000 ex-VAT, 30 numbered units). Track-only Perla Nera edition with MotoGP ground-effect carbon aerodynamics, Öhlins FKR/TTX, Brembo GP4-MS, 230 hp @ 13,500 rpm, 131 Nm @ 11,000 rpm, 165 kg dry weight.",
+      "sources": [
+        "https://www.aprilia.com/en_EN/aprilia-world/racing/aprilia-rsv4-x-ex3ma/",
+        "https://www.aprilia.com/us_EN/aprilia-world/racing/aprilia-rsv4-x-ex3ma/"
+      ]
+    }
+  },
+  {
+    "slug": "bimota-tesi-h2",
+    "id": "bimota-tesi-h2",
+    "brand": "Bimota",
+    "model": "Tesi H2",
+    "fullName": "Bimota Tesi H2",
+    "heroWord": "TESI H2",
+    "monogram": "BI",
+    "category": "exotics",
+    "featured": false,
+    "engineCategory": [
+      "supercharged",
+      "inline-4"
+    ],
+    "modelYear": 2025,
+    "marketSpec": "Limited Edition (250 units, Street-Legal)",
+    "streetLegal": true,
+    "livery": "Bimota Racing Red / Exposed Carbon",
+    "pageColor": "#7A1B24",
+    "accentColor": "#FFE100",
+    "image": "./assets/bikes/bimota-tesi-h2.webp",
+    "priceDisplay": "€64,000",
+    "priceNote": "Limited Production (250 units) EU MSRP",
+    "priceSortUsd": 69500,
+    "topSpeedKmh": 299,
+    "powerHp": 231,
+    "powerRpm": 11500,
+    "torqueNm": 141.7,
+    "torqueRpm": 11000,
+    "weightKg": 207,
+    "weightType": "Dry",
+    "seatHeightMm": 840,
+    "wheelbaseMm": 1445,
+    "engineLayout": "998 cc Supercharged I4",
+    "cooling": "Liquid",
+    "seatCapacity": "1 seat",
+    "colorways": [
+      {
+        "id": "bimota-red-carbon",
+        "name": "Bimota Racing Red / Exposed Carbon",
+        "swatchHex": "#B5202A",
+        "pageColor": "#7A1B24",
+        "image": "./assets/bikes/bimota-tesi-h2.webp"
+      }
+    ],
+    "rearTyreXRatio": 0.158,
+    "frontTyreXRatio": 0.843,
+    "heroMetrics": {
+      "power": {
+        "label": "Peak Power",
+        "metric": "231 hp @ 11,500 rpm",
+        "imperial": "231 hp @ 11,500 rpm"
+      },
+      "torque": {
+        "label": "Peak Torque",
+        "metric": "141.7 Nm @ 11k rpm",
+        "imperial": "104.5 lb-ft @ 11k"
+      },
+      "weight": {
+        "label": "Dry Weight",
+        "metric": "207 kg",
+        "imperial": "456.4 lb"
+      },
+      "engineLayout": {
+        "label": "Engine Layout",
+        "metric": "998 cc Supercharged I4",
+        "imperial": "60.9 cu in SC I4"
+      },
+      "cooling": {
+        "label": "Cooling",
+        "metric": "Liquid",
+        "imperial": "Liquid"
+      },
+      "sixth": {
+        "label": "Top Speed",
+        "metric": "299 km/h",
+        "imperial": "186 mph",
+        "note": "Hub-center steered (242 PS w/ Ram Air)"
+      }
+    },
+    "engine": {
+      "type": "4-stroke, liquid-cooled, DOHC, 16-valve, inline 4-cylinder w/ Kawasaki Centrifugal Supercharger",
+      "displacementCc": 998,
+      "boreMm": 76.0,
+      "strokeMm": 55.0,
+      "compressionRatio": "8.5:1",
+      "peakPowerHp": 231,
+      "peakPowerKw": 170,
+      "peakPowerPs": 231,
+      "peakPowerRpm": 11500,
+      "powerNote": "231 PS (170 kW / 228 bhp) static / 242 PS (178 kW) w/ Ram Air @ 11,500 rpm",
+      "peakTorqueNm": 141.7,
+      "peakTorqueLbFt": 104.5,
+      "peakTorqueRpm": 11000,
+      "redlineRpm": 14000,
+      "redlineNote": "14,000 rpm tachometer redline",
+      "fuelSystem": "DFI with four 50 mm throttle bodies & dual injection",
+      "exhaust": "Stainless-steel exhaust with Bimota bespoke silencer",
+      "transmission": "6-speed, return shift, dog-ring with Kawasaki Quick Shifter (KQS up/down)",
+      "clutch": "Wet multi-disc hydraulic assist-and-slipper clutch",
+      "finalDrive": "Sealed chain",
+      "cooling": "Liquid-cooled"
+    },
+    "performance": {
+      "topSpeedKmh": 299,
+      "topSpeedNote": "299 km/h (186 mph) electronically limited",
+      "zeroToHundredSec": null,
+      "zeroToHundredNote": "N/A (OEM unlisted)",
+      "fuelTankL": 17.0,
+      "wmtcLPer100km": null,
+      "estRangeKm": null,
+      "rangeLabel": "WMTC unlisted (17.0 L tank)",
+      "emissions": "Euro 5"
+    },
+    "chassis": {
+      "frame": "CNC billet aluminium plates bolted directly to engine + carbon-fiber bodywork",
+      "frontSuspension": "Hub-center steering CNC billet front swingarm w/ Öhlins TTX36 gas-charged monoshock",
+      "frontTravelMm": 100,
+      "rearSuspension": "CNC billet aluminium rear swingarm w/ Öhlins TTX36 gas-charged shock",
+      "rearTravelMm": 130,
+      "steeringDamper": "Öhlins electronic steering damper",
+      "rakeDeg": 21.3,
+      "trailMm": 117.0
+    },
+    "brakesWheels": {
+      "frontBrakes": "Dual semi-floating 330 mm discs, Brembo Stylema radial monobloc 4-piston calipers",
+      "rearBrakes": "Single 220 mm disc, opposed 2-piston Brembo caliper",
+      "absSystem": "KIBS (Kawasaki Intelligent anti-lock Brake System) w/ cornering management",
+      "frontWheel": "Forged aluminium alloy, 17 × 3.50\"",
+      "rearWheel": "Forged aluminium alloy, 17 × 6.00\"",
+      "frontTire": "120/70 ZR17",
+      "rearTire": "200/55 ZR17"
+    },
+    "dimensionsWeight": {
+      "lengthMm": 2074,
+      "widthMm": 770,
+      "heightMm": 1155,
+      "wheelbaseMm": 1445,
+      "seatHeightMm": 840,
+      "groundClearanceMm": null,
+      "weightKg": 207,
+      "weightType": "Dry",
+      "dryWeightKg": 207,
+      "seatCapacity": "1 seat"
+    },
+    "telemetry": {
+      "sourceNote": "Interpolated from OEM peak figures (231 PS @ 11,500 rpm; 141.7 Nm @ 11,000 rpm)",
+      "maxRpm": 14000,
+      "peakPower": {
+        "hp": 231,
+        "rpm": 11500
+      },
+      "peakTorque": {
+        "nm": 141.7,
+        "rpm": 11000
+      },
+      "curvePoints": [
+        { "rpm": 2000, "hp": 24, "nm": 84 },
+        { "rpm": 4000, "hp": 57, "nm": 102 },
+        { "rpm": 6000, "hp": 98, "nm": 119 },
+        { "rpm": 8000, "hp": 148, "nm": 134 },
+        { "rpm": 10000, "hp": 195, "nm": 140 },
+        { "rpm": 11000, "hp": 221, "nm": 141.7 },
+        { "rpm": 11500, "hp": 231, "nm": 140 },
+        { "rpm": 13000, "hp": 223, "nm": 126 },
+        { "rpm": 14000, "hp": 208, "nm": 109 }
+      ]
+    },
+    "hotspots": [
+      {
+        "id": "engine",
+        "xPct": 50,
+        "yPct": 57,
+        "title": "998 cc Supercharged Kawasaki I4",
+        "specs": [
+          ["Peak Power", "231 PS (242 PS w/ Ram Air)"],
+          ["Peak Torque", "141.7 Nm @ 11,000 rpm"],
+          ["Bore × Stroke", "76.0 × 55.0 mm (8.5:1)"],
+          ["Gearbox", "6-speed dog-ring w/ KQS"]
+        ]
+      },
+      {
+        "id": "suspension",
+        "xPct": 65,
+        "yPct": 54,
+        "title": "Hub-Center Steering & Dual TTX36",
+        "specs": [
+          ["Front System", "CNC billet front swingarm (HCS)"],
+          ["Front Shock", "Öhlins TTX36 piggyback (100 mm)"],
+          ["Rear Shock", "Öhlins TTX36 piggyback (130 mm)"],
+          ["Anti-Dive", "Zero-dive separated steering/braking"]
+        ]
+      },
+      {
+        "id": "brakes",
+        "xPct": 74,
+        "yPct": 66,
+        "title": "Brembo Stylema & KIBS Cornering",
+        "specs": [
+          ["Front Calipers", "Brembo Stylema 4-piston radial"],
+          ["Front Rotors", "Dual 330 mm semi-floating discs"],
+          ["Rear Brake", "220 mm disc, Brembo 2-piston"],
+          ["Wheels", "Bimota forged alloy 17-in"]
+        ]
+      },
+      {
+        "id": "exhaust",
+        "xPct": 34,
+        "yPct": 69,
+        "title": "Carbon Aero & 250 Numbered Units",
+        "specs": [
+          ["Dry Weight", "207 kg (219 kg curb w/ fuel)"],
+          ["Seat Adj.", "840 mm (+/- 10 mm eccentric)"],
+          ["Wheelbase", "1,445 mm (full carbon fairings)"],
+          ["Production", "250 hand-built units (Rimini)"]
+        ]
+      }
+    ],
+    "electronics": [
+      "Hub-Center Steering Anti-Dive Geometry",
+      "Bosch 6-Axis IMU Chassis Orientation",
+      "Kawasaki Cornering Management Function (KCMF)",
+      "Kawasaki TRaction Control (KTRC) & Launch Control",
+      "KIBS Cornering ABS & Engine Brake Control",
+      "Kawasaki Quick Shifter (KQS up/down)",
+      "Öhlins Electronic Steering Damper"
+    ],
+    "verification": {
+      "modelYear": 2025,
+      "marketSpec": "EU Street-Legal Limited Run (250 units)",
+      "oemSourceUrl": "https://bimota.it/en/tesi-h2/",
+      "secondarySourceUrl": "https://bimota.it/en/",
+      "notes": "Bimota Tesi H2 (€64,000 incl. VAT EU MSRP, 250 units). Combines Kawasaki's 998 cc supercharged inline-4 (231 PS / 170 kW static, 242 PS w/ Ram Air, 141.7 Nm) with Bimota's hub-center steered CNC billet swingarm chassis and dual Öhlins TTX36 shocks; 207 kg dry / 219 kg curb.",
+      "sources": [
+        "https://bimota.it/en/tesi-h2/",
+        "https://bimota.it/en/"
+      ]
+    }
+  },
+  {
+    "slug": "mv-agusta-rush-1000",
+    "id": "mv-agusta-rush-1000",
+    "brand": "MV Agusta",
+    "model": "Rush 1000",
+    "fullName": "MV Agusta Rush 1000",
+    "heroWord": "RUSH 1000",
+    "monogram": "MV",
+    "category": "exotics",
+    "featured": false,
+    "engineCategory": [
+      "inline-4"
+    ],
+    "modelYear": 2025,
+    "marketSpec": "Limited Edition (300 units, Street-Legal)",
+    "streetLegal": true,
+    "livery": "Mamba Dark Metallic / Exposed Carbon",
+    "pageColor": "#2D3036",
+    "accentColor": "#FFE100",
+    "image": "./assets/bikes/mv-agusta-rush-1000.webp",
+    "priceDisplay": "€49,799",
+    "priceNote": "Limited Edition (300 units) EU MSRP",
+    "priceSortUsd": 54000,
+    "topSpeedKmh": 300,
+    "powerHp": 208,
+    "powerRpm": 13000,
+    "torqueNm": 116.5,
+    "torqueRpm": 11000,
+    "weightKg": 186,
+    "weightType": "Dry",
+    "seatHeightMm": 845,
+    "wheelbaseMm": 1415,
+    "engineLayout": "998 cc Radial-Valve I4",
+    "cooling": "Liquid",
+    "seatCapacity": "1 seat (carbon tail section)",
+    "colorways": [
+      {
+        "id": "mamba-dark-carbon",
+        "name": "Mamba Dark Metallic / Exposed Carbon",
+        "swatchHex": "#3C4048",
+        "pageColor": "#2D3036",
+        "image": "./assets/bikes/mv-agusta-rush-1000.webp"
+      }
+    ],
+    "rearTyreXRatio": 0.158,
+    "frontTyreXRatio": 0.843,
+    "heroMetrics": {
+      "power": {
+        "label": "Peak Power",
+        "metric": "208 hp @ 13,000 rpm",
+        "imperial": "208 hp @ 13,000 rpm"
+      },
+      "torque": {
+        "label": "Peak Torque",
+        "metric": "116.5 Nm @ 11,000 rpm",
+        "imperial": "85.9 lb-ft @ 11k rpm"
+      },
+      "weight": {
+        "label": "Dry Weight",
+        "metric": "186 kg",
+        "imperial": "410.1 lb"
+      },
+      "engineLayout": {
+        "label": "Engine Layout",
+        "metric": "998 cc Radial-Valve I4",
+        "imperial": "60.9 cu in Radial I4"
+      },
+      "cooling": {
+        "label": "Cooling",
+        "metric": "Liquid",
+        "imperial": "Liquid"
+      },
+      "sixth": {
+        "label": "Top Speed",
+        "metric": "300+ km/h",
+        "imperial": "186+ mph",
+        "note": "OEM claimed >300 km/h (212 hp w/ Racing Kit)"
+      }
+    },
+    "engine": {
+      "type": "4-cylinder, 4-stroke, 16 radial titanium valves w/ DLC tappets & countershaft",
+      "displacementCc": 998,
+      "boreMm": 79.0,
+      "strokeMm": 50.9,
+      "compressionRatio": "13.4:1",
+      "peakPowerHp": 208,
+      "peakPowerKw": 153,
+      "peakPowerPs": 208,
+      "peakPowerRpm": 13000,
+      "powerNote": "208 hp (153 kW) @ 13,000 rpm (212 hp @ 13,600 rpm w/ optional Racing Kit)",
+      "peakTorqueNm": 116.5,
+      "peakTorqueLbFt": 85.9,
+      "peakTorqueRpm": 11000,
+      "redlineRpm": 14000,
+      "redlineNote": "14,000 rpm rev ceiling",
+      "fuelSystem": "MVICS 2.1 w/ 8 injectors (Mikuni lower + Magneti Marelli upper) & 50 mm Ride-by-Wire",
+      "exhaust": "SC-Project bespoke titanium twin-exit dragster exhaust (racing box included)",
+      "transmission": "6-speed cassette-style constant mesh w/ MV EAS 4.0 up/down quickshifter",
+      "clutch": "Wet multi-disc slipper clutch w/ Brembo radial master cylinder",
+      "finalDrive": "Chain",
+      "cooling": "Liquid-cooled w/ dedicated oil cooler"
+    },
+    "performance": {
+      "topSpeedKmh": 300,
+      "topSpeedNote": ">300 km/h (186+ mph) OEM claimed",
+      "zeroToHundredSec": null,
+      "zeroToHundredNote": "N/A (OEM unlisted)",
+      "fuelTankL": 16.0,
+      "wmtcLPer100km": null,
+      "estRangeKm": null,
+      "rangeLabel": "WMTC unlisted (16.0 L tank)",
+      "emissions": "Euro 5"
+    },
+    "chassis": {
+      "frame": "CrMo tubular steel trellis frame with aluminium alloy swingarm pivot plates",
+      "frontSuspension": "Öhlins Nix EC hydraulic USD fork w/ TiN treatment & electronic damping",
+      "frontTravelMm": 120,
+      "rearSuspension": "Single-sided aluminium swingarm w/ Öhlins EC TTX electronic shock absorber",
+      "rearTravelMm": 120,
+      "steeringDamper": "Öhlins EC electronic steering damper",
+      "rakeDeg": 24.0,
+      "trailMm": 97.0
+    },
+    "brakesWheels": {
+      "frontBrakes": "Dual 320 mm floating discs, Brembo Stylema radial monobloc 4-piston calipers & radial master cylinder",
+      "rearBrakes": "Single 220 mm disc, Brembo 2-piston caliper",
+      "absSystem": "Continental MK100 Cornering ABS w/ Rear-Wheel Lift Mitigation",
+      "frontWheel": "Forged aluminium Kineo-style spoke wheel, 3.50\" × 17\"",
+      "rearWheel": "Carbon-covered lenticular aero disc wheel, 6.00\" × 17\"",
+      "frontTire": "120/70 ZR17",
+      "rearTire": "200/55 ZR17"
+    },
+    "dimensionsWeight": {
+      "lengthMm": 2080,
+      "widthMm": 805,
+      "heightMm": 1090,
+      "wheelbaseMm": 1415,
+      "seatHeightMm": 845,
+      "groundClearanceMm": 141,
+      "weightKg": 186,
+      "weightType": "Dry",
+      "dryWeightKg": 186,
+      "seatCapacity": "1 seat (carbon tail section)"
+    },
+    "telemetry": {
+      "sourceNote": "Interpolated from OEM peak figures (208 hp @ 13,000 rpm; 116.5 Nm @ 11,000 rpm)",
+      "maxRpm": 14000,
+      "peakPower": {
+        "hp": 208,
+        "rpm": 13000
+      },
+      "peakTorque": {
+        "nm": 116.5,
+        "rpm": 11000
+      },
+      "curvePoints": [
+        { "rpm": 2000, "hp": 22, "nm": 61 },
+        { "rpm": 4000, "hp": 51, "nm": 83 },
+        { "rpm": 6000, "hp": 84, "nm": 96 },
+        { "rpm": 8000, "hp": 122, "nm": 106 },
+        { "rpm": 10000, "hp": 164, "nm": 113 },
+        { "rpm": 11000, "hp": 184, "nm": 116.5 },
+        { "rpm": 12500, "hp": 204, "nm": 113 },
+        { "rpm": 13000, "hp": 208, "nm": 109 },
+        { "rpm": 14000, "hp": 199, "nm": 97 }
+      ]
+    },
+    "hotspots": [
+      {
+        "id": "engine",
+        "xPct": 50,
+        "yPct": 57,
+        "title": "998 cc Radial-Valve Inline-4",
+        "specs": [
+          ["Peak Power", "208 hp (212 hp w/ Racing Kit)"],
+          ["Peak Torque", "116.5 Nm @ 11,000 rpm"],
+          ["Fueling", "MVICS 2.1 w/ 8 injectors"],
+          ["Shifter", "6-speed cassette w/ EAS 4.0"]
+        ]
+      },
+      {
+        "id": "suspension",
+        "xPct": 63,
+        "yPct": 44,
+        "title": "Öhlins Nix EC & EC TTX Suspension",
+        "specs": [
+          ["Front Fork", "Öhlins Nix EC USD TiN (120 mm)"],
+          ["Rear Shock", "Öhlins EC TTX electronic (120 mm)"],
+          ["Damper", "Öhlins EC electronic steering"],
+          ["Rear Wheel", "Carbon-covered lenticular disc"]
+        ]
+      },
+      {
+        "id": "brakes",
+        "xPct": 72,
+        "yPct": 65,
+        "title": "Brembo Stylema & Continental MK100",
+        "specs": [
+          ["Front Calipers", "Brembo Stylema 4-piston radial"],
+          ["Front Rotors", "Dual 320 mm floating discs"],
+          ["Rear Brake", "220 mm disc, Brembo 2-piston"],
+          ["ABS", "MK100 Cornering + lift mitigation"]
+        ]
+      },
+      {
+        "id": "exhaust",
+        "xPct": 31,
+        "yPct": 69,
+        "title": "Lenticular Wheel & 300 Units",
+        "specs": [
+          ["Dry Weight", "186 kg (205.5 kg running no fuel)"],
+          ["Top Speed", ">300 km/h (186+ mph claimed)"],
+          ["Wheelbase", "1,415 mm (845 mm seat)"],
+          ["Production", "300 numbered collector units"]
+        ]
+      }
+    ],
+    "electronics": [
+      "MVICS 2.1 8-Injector Vehicle Control",
+      "Öhlins Electronic EC Suspension & Damper",
+      "6-Axis IMU w/ 8-Level Traction Control",
+      "Front Lift Control (FLC) & Launch Control",
+      "Continental MK100 Cornering ABS w/ RLM",
+      "MV EAS 4.0 Up/Down Quickshifter & Cruise",
+      "5.5-in TFT Display w/ MV Ride App"
+    ],
+    "verification": {
+      "modelYear": 2025,
+      "marketSpec": "EU Street-Legal Limited Run (300 units)",
+      "oemSourceUrl": "https://www.mvagusta.com/product/rush/1000",
+      "secondarySourceUrl": "https://www.mvagusta.com/us/en/product/rush/1000",
+      "notes": "MV Agusta Rush 1000 (€49,799 EU MSRP, 300 units). Dragster-inspired limited edition featuring a carbon lenticular rear wheel cover, Öhlins EC suspension, 208 hp @ 13,000 rpm (212 hp w/ Racing Kit), 116.5 Nm @ 11,000 rpm, 186 kg dry weight, and >300 km/h claimed top speed.",
+      "sources": [
+        "https://www.mvagusta.com/product/rush/1000",
+        "https://www.mvagusta.com/us/en/product/rush/1000"
+      ]
+    }
+  }
+]

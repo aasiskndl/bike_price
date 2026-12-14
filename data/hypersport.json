@@ -1,0 +1,1314 @@
+[
+  {
+    "slug": "suzuki-hayabusa",
+    "id": "suzuki-hayabusa",
+    "brand": "Suzuki",
+    "model": "Hayabusa",
+    "fullName": "Suzuki Hayabusa",
+    "heroWord": "HAYABUSA",
+    "monogram": "SZ",
+    "category": "hypersport",
+    "featured": false,
+    "engineCategory": [
+      "inline-4"
+    ],
+    "modelYear": 2027,
+    "marketSpec": "2027 US/Global Spec",
+    "streetLegal": true,
+    "livery": "Pearl Brilliant White / Metallic Oort Gray No. 3 (SE)",
+    "pageColor": "#3D444D",
+    "accentColor": "#FFE100",
+    "image": "./assets/bikes/suzuki-hayabusa.webp",
+    "priceDisplay": "$19,699",
+    "priceNote": "2027 Base US MSRP",
+    "priceSortUsd": 19699,
+    "topSpeedKmh": 299,
+    "powerHp": 187.7,
+    "powerRpm": 9700,
+    "torqueNm": 150,
+    "torqueRpm": 7000,
+    "weightKg": 264,
+    "weightType": "Curb",
+    "seatHeightMm": 800,
+    "wheelbaseMm": 1480,
+    "engineLayout": "1,340 cc Inline-4",
+    "cooling": "Liquid",
+    "seatCapacity": "2 seats (solo cowl on SE)",
+    "colorways": [
+      {
+        "id": "pearl-brilliant-white-se",
+        "name": "Pearl Brilliant White / Metallic Oort Gray No. 3 (SE)",
+        "swatchHex": "#C9CED4",
+        "pageColor": "#3D444D",
+        "image": "./assets/bikes/suzuki-hayabusa.webp",
+        "priceDisplay": "$20,399",
+        "priceNote": "2027 Special Edition US MSRP",
+        "marketNote": "Special Edition (matching primary photo, solo seat cowl included)"
+      },
+      {
+        "id": "metallic-reflective-blue",
+        "name": "Metallic Reflective Blue / Glass Sparkle Black",
+        "swatchHex": "#1C4F9C",
+        "pageColor": "#143D7A",
+        "image": "./assets/bikes/suzuki-hayabusa.webp",
+        "priceDisplay": "$19,699",
+        "priceNote": "2027 Base US MSRP"
+      },
+      {
+        "id": "glass-sparkle-black",
+        "name": "Glass Sparkle Black",
+        "swatchHex": "#24272B",
+        "pageColor": "#282C32",
+        "image": "./assets/bikes/suzuki-hayabusa.webp",
+        "priceDisplay": "$19,699",
+        "priceNote": "2027 Base US MSRP"
+      }
+    ],
+    "rearTyreXRatio": 0.1823,
+    "frontTyreXRatio": 0.8542,
+    "heroMetrics": {
+      "power": {
+        "label": "Peak Power",
+        "metric": "187.7 hp @ 9,700 rpm",
+        "imperial": "187.7 hp @ 9,700 rpm"
+      },
+      "torque": {
+        "label": "Peak Torque",
+        "metric": "150 Nm @ 7,000 rpm",
+        "imperial": "110.6 lb-ft @ 7,000 rpm"
+      },
+      "weight": {
+        "label": "Curb Weight",
+        "metric": "264 kg",
+        "imperial": "582.0 lb"
+      },
+      "engineLayout": {
+        "label": "Engine Layout",
+        "metric": "1,340 cc Inline-4",
+        "imperial": "81.8 cu in Inline-4"
+      },
+      "cooling": {
+        "label": "Cooling",
+        "metric": "Liquid",
+        "imperial": "Liquid"
+      },
+      "sixth": {
+        "label": "Top Speed",
+        "metric": "299 km/h",
+        "imperial": "186 mph",
+        "note": "Electronically limited (gentleman's agreement)"
+      }
+    },
+    "engine": {
+      "type": "4-stroke, liquid-cooled, DOHC, inline 4-cylinder",
+      "displacementCc": 1340,
+      "boreMm": 81.0,
+      "strokeMm": 65.0,
+      "compressionRatio": "12.5:1",
+      "peakPowerHp": 187.7,
+      "peakPowerKw": 140,
+      "peakPowerPs": 190,
+      "peakPowerRpm": 9700,
+      "powerNote": "140 kW / 190 PS (187.7 hp) @ 9,700 rpm Global OEM; US OEM omits peak HP",
+      "peakTorqueNm": 150,
+      "peakTorqueLbFt": 110.6,
+      "peakTorqueRpm": 7000,
+      "redlineRpm": 11000,
+      "redlineNote": "11,000 rpm tachometer redline",
+      "fuelSystem": "Suzuki Fuel Injection with Ride-by-Wire dual-injector throttle bodies",
+      "exhaust": "4-2-1-2 dual brushed/chrome mufflers with catalytic converters",
+      "transmission": "6-speed constant mesh with Bi-directional Quick Shift System",
+      "clutch": "Suzuki Clutch Assist System (SCAS) wet multi-plate slipper clutch",
+      "finalDrive": "Chain RK50GSVZ3",
+      "cooling": "Liquid-cooled"
+    },
+    "performance": {
+      "topSpeedKmh": 299,
+      "topSpeedNote": "299 km/h (186 mph) electronically limited",
+      "zeroToHundredSec": null,
+      "zeroToHundredNote": "N/A (OEM unlisted)",
+      "fuelTankL": 20.0,
+      "wmtcLPer100km": 6.7,
+      "estRangeKm": 298,
+      "rangeLabel": "Est. Range (WMTC)",
+      "emissions": "Euro 5+ / EPA"
+    },
+    "chassis": {
+      "frame": "Twin-spar extruded/cast aluminium alloy frame with bolt-on steel subframe",
+      "frontSuspension": "Fully adjustable KYB inverted telescopic fork, coil spring, oil-damped (DLC-coated inner tubes)",
+      "frontTravelMm": 120,
+      "rearSuspension": "Fully adjustable KYB link-type single shock, coil spring, oil-damped",
+      "rearTravelMm": 140,
+      "steeringDamper": "Standard hydraulic steering damper",
+      "rakeDeg": 23.0,
+      "trailMm": 90.0
+    },
+    "brakesWheels": {
+      "frontBrakes": "Dual 320 mm floating discs, Brembo Stylema 4-piston radial-mount calipers",
+      "rearBrakes": "Single disc, Nissin 1-piston caliper",
+      "absSystem": "Motion Track Anti-lock & Combined Brake System (slope & load dependent)",
+      "frontWheel": "7-spoke cast aluminium alloy, 17M/C × MT3.50",
+      "rearWheel": "7-spoke cast aluminium alloy, 17M/C × MT6.00",
+      "frontTire": "Bridgestone Battlax Hypersport S22 120/70ZR17M/C (58W)",
+      "rearTire": "Bridgestone Battlax Hypersport S22 190/50ZR17M/C (73W)"
+    },
+    "dimensionsWeight": {
+      "lengthMm": 2180,
+      "widthMm": 735,
+      "heightMm": 1165,
+      "wheelbaseMm": 1480,
+      "seatHeightMm": 800,
+      "groundClearanceMm": 125,
+      "weightKg": 264,
+      "weightType": "Curb",
+      "dryWeightKg": null,
+      "seatCapacity": "2 seats (solo cowl on SE)"
+    },
+    "telemetry": {
+      "sourceNote": "Interpolated from Global OEM peaks (187.7 hp / 140 kW / 190 PS @ 9,700 rpm; 150 Nm @ 7,000 rpm)",
+      "maxRpm": 11000,
+      "peakPower": {
+        "hp": 187.7,
+        "rpm": 9700
+      },
+      "peakTorque": {
+        "nm": 150,
+        "rpm": 7000
+      },
+      "curvePoints": [
+        {
+          "rpm": 2000,
+          "hp": 32,
+          "nm": 112
+        },
+        {
+          "rpm": 3500,
+          "hp": 64,
+          "nm": 128
+        },
+        {
+          "rpm": 5000,
+          "hp": 99,
+          "nm": 139
+        },
+        {
+          "rpm": 7000,
+          "hp": 149,
+          "nm": 150
+        },
+        {
+          "rpm": 8500,
+          "hp": 174,
+          "nm": 145
+        },
+        {
+          "rpm": 9700,
+          "hp": 187.7,
+          "nm": 138
+        },
+        {
+          "rpm": 10500,
+          "hp": 183,
+          "nm": 124
+        },
+        {
+          "rpm": 11000,
+          "hp": 175,
+          "nm": 113
+        }
+      ]
+    },
+    "hotspots": [
+      {
+        "id": "engine",
+        "xPct": 49,
+        "yPct": 58,
+        "title": "1,340 cc DOHC Inline-4",
+        "specs": [
+          [
+            "Peak Power",
+            "187.7 hp (190 PS) @ 9,700 rpm"
+          ],
+          [
+            "Peak Torque",
+            "150 Nm @ 7,000 rpm"
+          ],
+          [
+            "Bore × Stroke",
+            "81.0 × 65.0 mm (12.5:1)"
+          ],
+          [
+            "Clutch",
+            "SCAS slipper w/ bi-dir quickshift"
+          ]
+        ]
+      },
+      {
+        "id": "suspension",
+        "xPct": 65,
+        "yPct": 43,
+        "title": "KYB Inverted Fork & Link Shock",
+        "specs": [
+          [
+            "Front Fork",
+            "Fully adj. KYB USD (120 mm)"
+          ],
+          [
+            "Rear Shock",
+            "KYB link monoshock (140 mm)"
+          ],
+          [
+            "Frame",
+            "Twin-spar aluminium alloy"
+          ],
+          [
+            "Geometry",
+            "23.0° rake / 1,480 mm WB"
+          ]
+        ]
+      },
+      {
+        "id": "brakes",
+        "xPct": 72,
+        "yPct": 65,
+        "title": "Brembo Stylema & Motion Track ABS",
+        "specs": [
+          [
+            "Front Calipers",
+            "Brembo Stylema 4-piston radial"
+          ],
+          [
+            "Front Rotors",
+            "Dual 320 mm floating discs"
+          ],
+          [
+            "Rear Brake",
+            "Nissin single disc, 1-piston"
+          ],
+          [
+            "ABS",
+            "Motion Track Combined Brake"
+          ]
+        ]
+      },
+      {
+        "id": "exhaust",
+        "xPct": 31,
+        "yPct": 68,
+        "title": "Twin-Sided 4-2-1-2 Aero & Exhaust",
+        "specs": [
+          [
+            "Exhaust",
+            "4-2-1-2 twin symmetrical mufflers"
+          ],
+          [
+            "Top Speed",
+            "299 km/h (elec. limited)"
+          ],
+          [
+            "Curb Weight",
+            "264 kg (20.0 L tank)"
+          ],
+          [
+            "Tires",
+            "Battlax S22 120/70 & 190/50 ZR17"
+          ]
+        ]
+      }
+    ],
+    "electronics": [
+      "Suzuki Intelligent Ride System (S.I.R.S.)",
+      "6-Axis Bosch IMU",
+      "Suzuki Drive Mode Selector Alpha (SDMS-α)",
+      "Motion Track Traction Control (10 modes)",
+      "Anti-Lift Control & Engine Brake Control",
+      "Bi-directional Quick Shift System",
+      "Launch Control & Cruise Control",
+      "Hill Hold & Slope Dependent Control"
+    ],
+    "verification": {
+      "modelYear": "2027",
+      "marketSpec": "2027 US / Global Spec",
+      "oemSourceUrl": "https://suzukicycles.com/sportbike/2027/hayabusa",
+      "secondarySourceUrl": "https://www.globalsuzuki.com/motorcycle/smgs/products/2026hayabusa/",
+      "notes": "2027 Suzuki Hayabusa Base ($19,699 US MSRP) and Special Edition Pearl Brilliant White / Metallic Oort Gray No. 3 ($20,399 US MSRP, matching primary photo). Global OEM rating is 140 kW / 190 PS (187.7 mechanical hp) @ 9,700 rpm and 150 Nm @ 7,000 rpm; US OEM spec sheet omits peak HP. 264 kg (582 lb) curb weight w/ standard ELIIY Power Li-ion battery.",
+      "sources": [
+        "https://suzukicycles.com/sportbike/2027/hayabusa",
+        "https://www.globalsuzuki.com/motorcycle/smgs/products/2026hayabusa/"
+      ]
+    }
+  },
+  {
+    "slug": "kawasaki-ninja-zx-14r",
+    "id": "kawasaki-ninja-zx-14r",
+    "brand": "Kawasaki",
+    "model": "Ninja ZX-14R ABS",
+    "fullName": "Kawasaki Ninja ZX-14R ABS",
+    "heroWord": "NINJA ZX-14R",
+    "monogram": "KW",
+    "category": "hypersport",
+    "featured": false,
+    "engineCategory": [
+      "inline-4"
+    ],
+    "modelYear": 2026,
+    "marketSpec": "2026 US/Global Spec",
+    "streetLegal": true,
+    "livery": "Metallic Diablo Black / Golden Blazed Green",
+    "pageColor": "#1F4228",
+    "accentColor": "#FFE100",
+    "image": "./assets/bikes/kawasaki-ninja-zx-14r.webp",
+    "priceDisplay": "$17,599",
+    "priceNote": "2026 Base US MSRP",
+    "priceSortUsd": 17599,
+    "topSpeedKmh": 299,
+    "powerHp": 197.3,
+    "powerRpm": 10000,
+    "torqueNm": 158.0,
+    "torqueRpm": 7500,
+    "weightKg": 269,
+    "weightType": "Curb",
+    "seatHeightMm": 800,
+    "wheelbaseMm": 1480,
+    "engineLayout": "1,441 cc Inline-4",
+    "cooling": "Liquid",
+    "seatCapacity": "2 seats",
+    "colorways": [
+      {
+        "id": "diablo-black-blazed-green",
+        "name": "Metallic Diablo Black / Golden Blazed Green",
+        "swatchHex": "#2F8A3A",
+        "pageColor": "#1F4228",
+        "image": "./assets/bikes/kawasaki-ninja-zx-14r.webp",
+        "priceDisplay": "$17,599",
+        "priceNote": "2026 Base US MSRP",
+        "marketNote": "Archive studio cutout livery"
+      },
+      {
+        "id": "matte-sovereign-red",
+        "name": "Metallic Matte Sovereign Red / Metallic Flat Spark Black",
+        "swatchHex": "#96242C",
+        "pageColor": "#5E191E",
+        "image": "./assets/bikes/kawasaki-ninja-zx-14r.webp",
+        "priceDisplay": "$17,599",
+        "priceNote": "2026 Base US MSRP",
+        "marketNote": "2026 US official showroom colorway"
+      }
+    ],
+    "rearTyreXRatio": 0.1832,
+    "frontTyreXRatio": 0.86,
+    "heroMetrics": {
+      "power": {
+        "label": "Peak Power",
+        "metric": "197.3 hp @ 10,000 rpm",
+        "imperial": "197.3 hp @ 10,000 rpm"
+      },
+      "torque": {
+        "label": "Peak Torque",
+        "metric": "158.0 Nm @ 7,500 rpm",
+        "imperial": "116.5 lb-ft @ 7.5k rpm"
+      },
+      "weight": {
+        "label": "Curb Weight",
+        "metric": "269 kg",
+        "imperial": "593.1 lb"
+      },
+      "engineLayout": {
+        "label": "Engine Layout",
+        "metric": "1,441 cc Inline-4",
+        "imperial": "87.9 cu in Inline-4"
+      },
+      "cooling": {
+        "label": "Cooling",
+        "metric": "Liquid",
+        "imperial": "Liquid"
+      },
+      "sixth": {
+        "label": "Top Speed",
+        "metric": "299 km/h",
+        "imperial": "186 mph",
+        "note": "Electronically limited (210 PS w/ Ram Air)"
+      }
+    },
+    "engine": {
+      "type": "4-stroke, liquid-cooled, DOHC, 16-valve, inline 4-cylinder",
+      "displacementCc": 1441,
+      "boreMm": 84.0,
+      "strokeMm": 65.0,
+      "compressionRatio": "12.3:1",
+      "peakPowerHp": 197.3,
+      "peakPowerKw": 147.1,
+      "peakPowerPs": 200,
+      "peakPowerRpm": 10000,
+      "powerNote": "200 PS / 147.1 kW (197.3 hp) static; 210 PS (207 hp) w/ Ram Air @ 10,000 rpm",
+      "peakTorqueNm": 158.0,
+      "peakTorqueLbFt": 116.5,
+      "peakTorqueRpm": 7500,
+      "redlineRpm": 11000,
+      "redlineNote": "11,000 rpm tachometer redline",
+      "fuelSystem": "DFI with four 44 mm Mikuni throttle bodies and dual throttle valves",
+      "exhaust": "4-2-1-2 dual tapered stainless-steel mufflers",
+      "transmission": "6-speed return shift",
+      "clutch": "Wet multi-disc back-torque limiting slipper clutch",
+      "finalDrive": "Sealed chain",
+      "cooling": "Liquid-cooled"
+    },
+    "performance": {
+      "topSpeedKmh": 299,
+      "topSpeedNote": "299 km/h (186 mph) electronically limited",
+      "zeroToHundredSec": null,
+      "zeroToHundredNote": "N/A (OEM unlisted)",
+      "fuelTankL": 22.0,
+      "wmtcLPer100km": null,
+      "estRangeKm": null,
+      "rangeLabel": "WMTC unlisted (22.0 L tank)",
+      "emissions": "EPA / ADR"
+    },
+    "chassis": {
+      "frame": "Die-cast aluminium monocoque frame",
+      "frontSuspension": "43 mm inverted cartridge fork with adj. preload, 18-way compression & 15-way rebound damping",
+      "frontTravelMm": 117,
+      "rearSuspension": "Bottom-Link Uni-Trak gas-charged shock w/ piggyback reservoir, stepless damping & remote preload",
+      "rearTravelMm": 120,
+      "steeringDamper": "Not fitted OEM",
+      "rakeDeg": 23.0,
+      "trailMm": 93.0
+    },
+    "brakesWheels": {
+      "frontBrakes": "Dual semi-floating 310 mm Brembo discs, dual radial-mount Brembo M50 monobloc 4-piston calipers",
+      "rearBrakes": "Single 250 mm petal disc, opposed 2-piston caliper",
+      "absSystem": "Kawasaki ABS with stainless steel braided lines",
+      "frontWheel": "10-spoke light alloy, 17 × 3.50\"",
+      "rearWheel": "10-spoke light alloy, 17 × 6.00\"",
+      "frontTire": "120/70ZR17M/C (58W)",
+      "rearTire": "190/50ZR17M/C (73W)"
+    },
+    "dimensionsWeight": {
+      "lengthMm": 2170,
+      "widthMm": 770,
+      "heightMm": 1170,
+      "wheelbaseMm": 1480,
+      "seatHeightMm": 800,
+      "groundClearanceMm": 125,
+      "weightKg": 269,
+      "weightType": "Curb",
+      "dryWeightKg": null,
+      "seatCapacity": "2 seats"
+    },
+    "telemetry": {
+      "sourceNote": "Interpolated from OEM peak figures (197.3 hp static / 207 hp ram-air @ 10,000 rpm; 158.0 Nm / 116.5 lb-ft @ 7,500 rpm)",
+      "maxRpm": 11000,
+      "peakPower": {
+        "hp": 197.3,
+        "rpm": 10000
+      },
+      "peakTorque": {
+        "nm": 158.0,
+        "rpm": 7500
+      },
+      "curvePoints": [
+        {
+          "rpm": 2000,
+          "hp": 34,
+          "nm": 118
+        },
+        {
+          "rpm": 3500,
+          "hp": 67,
+          "nm": 135
+        },
+        {
+          "rpm": 5000,
+          "hp": 105,
+          "nm": 148
+        },
+        {
+          "rpm": 7500,
+          "hp": 165,
+          "nm": 158.0
+        },
+        {
+          "rpm": 9000,
+          "hp": 189,
+          "nm": 149
+        },
+        {
+          "rpm": 10000,
+          "hp": 197.3,
+          "nm": 140
+        },
+        {
+          "rpm": 10500,
+          "hp": 193,
+          "nm": 131
+        },
+        {
+          "rpm": 11000,
+          "hp": 185,
+          "nm": 120
+        }
+      ]
+    },
+    "hotspots": [
+      {
+        "id": "engine",
+        "xPct": 49,
+        "yPct": 58,
+        "title": "1,441 cc Ram-Air Inline-4",
+        "specs": [
+          [
+            "Peak Power",
+            "197.3 hp (200 PS static)"
+          ],
+          [
+            "Peak Torque",
+            "158.0 Nm (116.5 lb-ft) @ 7,500 rpm"
+          ],
+          [
+            "Bore × Stroke",
+            "84.0 × 65.0 mm (12.3:1)"
+          ],
+          [
+            "Injection",
+            "4× 44 mm Mikuni w/ dual valves"
+          ]
+        ]
+      },
+      {
+        "id": "suspension",
+        "xPct": 63,
+        "yPct": 42,
+        "title": "Aluminium Monocoque & Bottom-Link",
+        "specs": [
+          [
+            "Frame",
+            "Die-cast aluminium monocoque"
+          ],
+          [
+            "Front Fork",
+            "43 mm inverted cartridge (117 mm)"
+          ],
+          [
+            "Rear Shock",
+            "Bottom-Link Uni-Trak (120 mm)"
+          ],
+          [
+            "Wheelbase",
+            "1,480 mm (800 mm seat)"
+          ]
+        ]
+      },
+      {
+        "id": "brakes",
+        "xPct": 72,
+        "yPct": 66,
+        "title": "Brembo M50 Monobloc Package",
+        "specs": [
+          [
+            "Front Calipers",
+            "Brembo M50 radial 4-piston"
+          ],
+          [
+            "Front Rotors",
+            "Dual 310 mm semi-floating discs"
+          ],
+          [
+            "Rear Brake",
+            "250 mm petal disc, 2-piston"
+          ],
+          [
+            "Lines",
+            "Braided stainless steel + ABS"
+          ]
+        ]
+      },
+      {
+        "id": "exhaust",
+        "xPct": 31,
+        "yPct": 69,
+        "title": "Twin 4-2-1-2 Hypersport Exhaust",
+        "specs": [
+          [
+            "System",
+            "4-2-1-2 dual tapered mufflers"
+          ],
+          [
+            "Fuel Tank",
+            "22.0 L (5.8 US gal)"
+          ],
+          [
+            "Curb Weight",
+            "269 kg (593.1 lb)"
+          ],
+          [
+            "Top Speed",
+            "299 km/h (elec. limited)"
+          ]
+        ]
+      }
+    ],
+    "electronics": [
+      "3-Mode KTRC Traction Control",
+      "Dual Power Modes (Full / Low ~75%)",
+      "Kawasaki ABS",
+      "Twin-Dial Analog/LCD Multifunction Cluster",
+      "Economical Riding Indicator",
+      "Back-Torque Limiting Slipper Clutch"
+    ],
+    "verification": {
+      "modelYear": "2026",
+      "marketSpec": "2026 US / Global Spec",
+      "oemSourceUrl": "https://www.kawasaki.com.au/en-au/motorcycle/ninja/hypersport/ninja-zx-14r",
+      "notes": "2026 Kawasaki Ninja ZX-14R ABS ($17,599 US MSRP; 116.5 lb-ft / 158.0 Nm @ 7,500 rpm; 593.1 lb / 269 kg curb). Static power 147.1 kW / 200 PS (197.3 hp) @ 10,000 rpm from Kawasaki AU spec sheet. Primary cutout shows Metallic Diablo Black / Golden Blazed Green; 2026 US showroom livery is Metallic Matte Sovereign Red.",
+      "sources": [
+        "https://www.kawasaki.com.au/en-au/motorcycle/ninja/hypersport/ninja-zx-14r"
+      ]
+    }
+  },
+  {
+    "slug": "kawasaki-ninja-h2-carbon",
+    "id": "kawasaki-ninja-h2-carbon",
+    "brand": "Kawasaki",
+    "model": "Ninja H2 Carbon",
+    "fullName": "Kawasaki Ninja H2 Carbon",
+    "heroWord": "NINJA H2 CARBON",
+    "monogram": "KW",
+    "category": "hypersport",
+    "featured": false,
+    "engineCategory": [
+      "supercharged",
+      "inline-4"
+    ],
+    "modelYear": 2027,
+    "marketSpec": "2027 US/EU Spec (Euro 5+)",
+    "streetLegal": true,
+    "livery": "Mirror Coated Spark Black",
+    "pageColor": "#26332D",
+    "accentColor": "#FFE100",
+    "image": "./assets/bikes/kawasaki-ninja-h2-carbon.webp",
+    "priceDisplay": "$39,400",
+    "priceNote": "2027 Base US MSRP",
+    "priceSortUsd": 39400,
+    "topSpeedKmh": 299,
+    "powerHp": 206,
+    "powerRpm": 11000,
+    "torqueNm": 135.0,
+    "torqueRpm": 8500,
+    "weightKg": 238,
+    "weightType": "Curb",
+    "seatHeightMm": 825,
+    "wheelbaseMm": 1455,
+    "engineLayout": "998 cc Supercharged I4",
+    "cooling": "Liquid",
+    "seatCapacity": "1 seat",
+    "colorways": [
+      {
+        "id": "mirror-coated-spark-black",
+        "name": "Mirror Coated Spark Black",
+        "swatchHex": "#2F3D36",
+        "pageColor": "#26332D",
+        "image": "./assets/bikes/kawasaki-ninja-h2-carbon.webp"
+      }
+    ],
+    "rearTyreXRatio": 0.1627,
+    "frontTyreXRatio": 0.8554,
+    "heroMetrics": {
+      "power": {
+        "label": "Peak Power",
+        "metric": "206 hp @ 11,000 rpm",
+        "imperial": "206 hp @ 11,000 rpm"
+      },
+      "torque": {
+        "label": "Peak Torque",
+        "metric": "135.0 Nm @ 8,500 rpm",
+        "imperial": "99.5 lb-ft @ 8.5k rpm"
+      },
+      "weight": {
+        "label": "Curb Weight",
+        "metric": "238 kg",
+        "imperial": "524.8 lb"
+      },
+      "engineLayout": {
+        "label": "Engine Layout",
+        "metric": "998 cc Supercharged I4",
+        "imperial": "60.9 cu in SC I4"
+      },
+      "cooling": {
+        "label": "Cooling",
+        "metric": "Liquid",
+        "imperial": "Liquid"
+      },
+      "sixth": {
+        "label": "Top Speed",
+        "metric": "299 km/h",
+        "imperial": "186 mph",
+        "note": "Electronically limited Euro 5+ street supercharged hypersport"
+      }
+    },
+    "engine": {
+      "type": "4-stroke, liquid-cooled, DOHC, 16-valve, inline 4-cylinder w/ Kawasaki Centrifugal Supercharger",
+      "displacementCc": 998,
+      "boreMm": 76.0,
+      "strokeMm": 55.0,
+      "compressionRatio": "11.2:1",
+      "peakPowerHp": 206,
+      "peakPowerKw": 154.0,
+      "peakPowerPs": 209,
+      "peakPowerRpm": 11000,
+      "powerNote": "206 hp (154.0 kW / 209 PS) w/ Ram Air; 197 hp (147.1 kW / 200 PS) static @ 11,000 rpm (ISO 4106)",
+      "peakTorqueNm": 135.0,
+      "peakTorqueLbFt": 99.5,
+      "peakTorqueRpm": 8500,
+      "redlineRpm": 12500,
+      "redlineNote": "12,500 rpm tachometer redline (Euro 5+ tune)",
+      "fuelSystem": "DFI with four 40 mm throttle bodies and dual injection",
+      "exhaust": "Stainless-steel exhaust with large single-sided megaphone silencer",
+      "transmission": "6-speed, return shift, dog-ring with Kawasaki Quick Shifter (KQS up/down)",
+      "clutch": "Wet multi-disc hydraulic assist-and-slipper clutch",
+      "finalDrive": "Sealed chain",
+      "cooling": "Liquid-cooled"
+    },
+    "performance": {
+      "topSpeedKmh": 299,
+      "topSpeedNote": "299 km/h (186 mph) electronically limited",
+      "zeroToHundredSec": null,
+      "zeroToHundredNote": "N/A (OEM unlisted)",
+      "fuelTankL": 17.0,
+      "wmtcLPer100km": null,
+      "estRangeKm": null,
+      "rangeLabel": "WMTC unlisted (17.0 L tank)",
+      "emissions": "Euro 5+ / EPA"
+    },
+    "chassis": {
+      "frame": "High-tensile steel trellis frame with swingarm mounting plate & CFRP upper cowl",
+      "frontSuspension": "43 mm inverted KYB AOS-II fork with adjustable compression, rebound & spring preload",
+      "frontTravelMm": 120,
+      "rearSuspension": "Uni-Trak, Öhlins TTX36 gas-charged shock w/ piggyback reservoir, 24-way damping & 15-way preload",
+      "rearTravelMm": 135,
+      "steeringDamper": "Öhlins Electronic Steering Damper",
+      "rakeDeg": 24.5,
+      "trailMm": 103.0
+    },
+    "brakesWheels": {
+      "frontBrakes": "Dual 330 mm semi-floating discs, Brembo Hypure radial-mount monobloc 4-piston calipers",
+      "rearBrakes": "Single 250 mm disc, opposed 2-piston caliper",
+      "absSystem": "KIBS (Kawasaki Intelligent anti-lock Brake System) w/ cornering management",
+      "frontWheel": "Cast aluminium star-pattern, 17 × 3.50\"",
+      "rearWheel": "Single-sided swingarm cast aluminium, 17 × 6.00\"",
+      "frontTire": "Bridgestone Battlax RS11 120/70-17 (58W)",
+      "rearTire": "Bridgestone Battlax RS11 200/55-17 (78W)"
+    },
+    "dimensionsWeight": {
+      "lengthMm": 2085,
+      "widthMm": 770,
+      "heightMm": 1125,
+      "wheelbaseMm": 1455,
+      "seatHeightMm": 825,
+      "groundClearanceMm": 130,
+      "weightKg": 238,
+      "weightType": "Curb",
+      "dryWeightKg": 218,
+      "seatCapacity": "1 seat"
+    },
+    "telemetry": {
+      "sourceNote": "Interpolated from 2027 OEM peak figures (206 hp ISO / 209 PS w/ Ram Air @ 11,000 rpm; 135.0 Nm / 99.5 lb-ft @ 8,500 rpm)",
+      "maxRpm": 12500,
+      "peakPower": {
+        "hp": 206,
+        "rpm": 11000
+      },
+      "peakTorque": {
+        "nm": 135.0,
+        "rpm": 8500
+      },
+      "curvePoints": [
+        {
+          "rpm": 2000,
+          "hp": 25,
+          "nm": 88
+        },
+        {
+          "rpm": 4000,
+          "hp": 59,
+          "nm": 106
+        },
+        {
+          "rpm": 6000,
+          "hp": 105,
+          "nm": 124
+        },
+        {
+          "rpm": 8500,
+          "hp": 161,
+          "nm": 135.0
+        },
+        {
+          "rpm": 10000,
+          "hp": 194,
+          "nm": 132
+        },
+        {
+          "rpm": 11000,
+          "hp": 206,
+          "nm": 127
+        },
+        {
+          "rpm": 12000,
+          "hp": 198,
+          "nm": 117
+        },
+        {
+          "rpm": 12500,
+          "hp": 189,
+          "nm": 108
+        }
+      ]
+    },
+    "hotspots": [
+      {
+        "id": "engine",
+        "xPct": 50,
+        "yPct": 57,
+        "title": "998 cc Centrifugal Supercharged I4",
+        "specs": [
+          [
+            "Peak Power",
+            "206 hp @ 11,000 rpm (ISO)"
+          ],
+          [
+            "Peak Torque",
+            "135.0 Nm (99.5 lb-ft) @ 8,500 rpm"
+          ],
+          [
+            "Compression",
+            "11.2:1 Euro 5+ w/ 40 mm TB"
+          ],
+          [
+            "Gearbox",
+            "6-speed dog-ring w/ KQS"
+          ]
+        ]
+      },
+      {
+        "id": "suspension",
+        "xPct": 64,
+        "yPct": 44,
+        "title": "KYB AOS-II & Öhlins TTX36 Chassis",
+        "specs": [
+          [
+            "Front Fork",
+            "43 mm KYB AOS-II (120 mm)"
+          ],
+          [
+            "Rear Shock",
+            "Öhlins TTX36 piggyback (135 mm)"
+          ],
+          [
+            "Damper",
+            "Öhlins Electronic Steering"
+          ],
+          [
+            "Upper Cowl",
+            "CFRP Carbon-Fiber + Trellis"
+          ]
+        ]
+      },
+      {
+        "id": "brakes",
+        "xPct": 72,
+        "yPct": 65,
+        "title": "Brembo Hypure & KIBS Braking",
+        "specs": [
+          [
+            "Front Calipers",
+            "Brembo Hypure monobloc 4-piston"
+          ],
+          [
+            "Front Rotors",
+            "Dual 330 mm semi-floating"
+          ],
+          [
+            "Rear Brake",
+            "250 mm disc, 2-piston caliper"
+          ],
+          [
+            "Electronics",
+            "KIBS Cornering ABS"
+          ]
+        ]
+      },
+      {
+        "id": "exhaust",
+        "xPct": 30,
+        "yPct": 68,
+        "title": "Single-Sided Swingarm & Aero",
+        "specs": [
+          [
+            "Bodywork",
+            "Self-healing highly durable paint"
+          ],
+          [
+            "Rear Tire",
+            "Battlax RS11 200/55-17"
+          ],
+          [
+            "Curb Weight",
+            "238 kg (218 kg dry)"
+          ],
+          [
+            "Top Speed",
+            "299 km/h (elec. limited)"
+          ]
+        ]
+      }
+    ],
+    "electronics": [
+      "Bosch 6-Axis IMU Chassis Orientation",
+      "Kawasaki Cornering Management Function (KCMF)",
+      "Kawasaki TRaction Control (KTRC)",
+      "Kawasaki Launch Control Mode (KLCM)",
+      "Kawasaki Intelligent anti-lock Brake System (KIBS)",
+      "Kawasaki Engine Brake Control (KEBC)",
+      "Kawasaki Quick Shifter (KQS up/down)",
+      "Rideology The App Connectivity"
+    ],
+    "verification": {
+      "modelYear": "2027",
+      "marketSpec": "2027 US / EU Euro 5+ Spec",
+      "oemSourceUrl": "https://www.kawasaki.com/en-us/motorcycle/ninja/hypersport/ninja-h2/2027-ninja-h2-carbon-abs",
+      "notes": "2027 Kawasaki Ninja H2 Carbon ABS ($39,400 US MSRP). Euro 5+ revised supercharged engine rated at 206 hp (154.0 kW / 209 PS w/ Ram Air; 147.1 kW / 200 PS static) @ 11,000 rpm, 99.5 lb-ft (135.0 Nm) @ 8,500 rpm, 11.2:1 compression, four 40 mm throttle bodies, and Brembo Hypure front calipers.",
+      "sources": [
+        "https://www.kawasaki.com/en-us/motorcycle/ninja/hypersport/ninja-h2/2027-ninja-h2-carbon-abs"
+      ]
+    }
+  },
+  {
+    "slug": "kawasaki-ninja-h2-sx-se",
+    "id": "kawasaki-ninja-h2-sx-se",
+    "brand": "Kawasaki",
+    "model": "Ninja H2 SX SE",
+    "fullName": "Kawasaki Ninja H2 SX SE",
+    "heroWord": "NINJA H2 SX SE",
+    "monogram": "KW",
+    "category": "hypersport",
+    "featured": false,
+    "engineCategory": [
+      "supercharged",
+      "inline-4"
+    ],
+    "modelYear": 2026,
+    "marketSpec": "2026 US/EU Spec",
+    "streetLegal": true,
+    "livery": "Emerald Blazed Green / Metallic Diablo Black / Metallic Graphite Gray",
+    "pageColor": "#2D332B",
+    "accentColor": "#FFE100",
+    "image": "./assets/bikes/kawasaki-ninja-h2-sx-se.webp",
+    "priceDisplay": "$29,999",
+    "priceNote": "2026 Base US MSRP",
+    "priceSortUsd": 29999,
+    "topSpeedKmh": 299,
+    "powerHp": 207,
+    "powerRpm": 11000,
+    "torqueNm": 137.3,
+    "torqueRpm": 8500,
+    "weightKg": 268,
+    "weightType": "Curb",
+    "seatHeightMm": 835,
+    "wheelbaseMm": 1480,
+    "engineLayout": "998 cc Balanced SC I4",
+    "cooling": "Liquid",
+    "seatCapacity": "2 seats",
+    "colorways": [
+      {
+        "id": "emerald-blazed-green",
+        "name": "Emerald Blazed Green / Metallic Diablo Black / Metallic Graphite Gray",
+        "swatchHex": "#2C7A3E",
+        "pageColor": "#2D332B",
+        "image": "./assets/bikes/kawasaki-ninja-h2-sx-se.webp",
+        "priceDisplay": "$29,999",
+        "priceNote": "2026 Base US MSRP",
+        "marketNote": "Matches primary studio cutout"
+      },
+      {
+        "id": "golden-black-diablo-black",
+        "name": "Metallic Brilliant Golden Black / Metallic Diablo Black",
+        "swatchHex": "#423D30",
+        "pageColor": "#2E2C26",
+        "image": "./assets/bikes/kawasaki-ninja-h2-sx-se.webp",
+        "priceDisplay": "$29,999",
+        "priceNote": "2026 Base US MSRP"
+      }
+    ],
+    "rearTyreXRatio": 0.191,
+    "frontTyreXRatio": 0.862,
+    "heroMetrics": {
+      "power": {
+        "label": "Peak Power",
+        "metric": "207 hp @ 11,000 rpm",
+        "imperial": "207 hp @ 11,000 rpm"
+      },
+      "torque": {
+        "label": "Peak Torque",
+        "metric": "137.3 Nm @ 8,500 rpm",
+        "imperial": "101.3 lb-ft @ 8.5k rpm"
+      },
+      "weight": {
+        "label": "Curb Weight",
+        "metric": "268 kg",
+        "imperial": "590.9 lb"
+      },
+      "engineLayout": {
+        "label": "Engine Layout",
+        "metric": "998 cc Balanced SC I4",
+        "imperial": "60.9 cu in Balanced SC"
+      },
+      "cooling": {
+        "label": "Cooling",
+        "metric": "Liquid",
+        "imperial": "Liquid"
+      },
+      "sixth": {
+        "label": "Top Speed",
+        "metric": "299 km/h",
+        "imperial": "186 mph",
+        "note": "Electronically limited (210 PS w/ Ram Air)"
+      }
+    },
+    "engine": {
+      "type": "4-stroke, liquid-cooled, DOHC, 16-valve, inline 4-cylinder w/ Balanced Supercharger",
+      "displacementCc": 998,
+      "boreMm": 76.0,
+      "strokeMm": 55.0,
+      "compressionRatio": "11.2:1",
+      "peakPowerHp": 207,
+      "peakPowerKw": 154.4,
+      "peakPowerPs": 210,
+      "peakPowerRpm": 11000,
+      "powerNote": "210 PS (207 hp) w/ Ram Air; 200 PS (197 hp) static @ 11,000 rpm",
+      "peakTorqueNm": 137.3,
+      "peakTorqueLbFt": 101.3,
+      "peakTorqueRpm": 8500,
+      "redlineRpm": 12500,
+      "redlineNote": "12,500 rpm tachometer redline",
+      "fuelSystem": "DFI with four 40 mm throttle bodies",
+      "exhaust": "Stainless-steel 4-2-1 exhaust with upswept silencer",
+      "transmission": "6-speed, return shift, dog-ring with bi-directional KQS",
+      "clutch": "Wet multi-disc assist-and-slipper clutch",
+      "finalDrive": "Sealed chain",
+      "cooling": "Liquid-cooled"
+    },
+    "performance": {
+      "topSpeedKmh": 299,
+      "topSpeedNote": "299 km/h (186 mph) electronically limited",
+      "zeroToHundredSec": null,
+      "zeroToHundredNote": "N/A (OEM unlisted)",
+      "fuelTankL": 19.0,
+      "wmtcLPer100km": null,
+      "estRangeKm": null,
+      "rangeLabel": "WMTC unlisted (19.0 L tank)",
+      "emissions": "Euro 5+ / EPA"
+    },
+    "chassis": {
+      "frame": "High-tensile steel trellis frame with passenger/pannier mounting",
+      "frontSuspension": "43 mm Showa inverted fork w/ KECS electronic damping & Skyhook EERA, manual preload",
+      "frontTravelMm": 120,
+      "rearSuspension": "New Uni-Trak Showa KECS gas-charged shock w/ piggyback reservoir & remote manual preload",
+      "rearTravelMm": 139,
+      "steeringDamper": "Not fitted OEM",
+      "rakeDeg": 24.7,
+      "trailMm": 103.0
+    },
+    "brakesWheels": {
+      "frontBrakes": "Dual semi-floating 320 mm discs, Brembo Stylema radial-mount monobloc 4-piston calipers",
+      "rearBrakes": "Single 250 mm disc, opposed 2-piston caliper",
+      "absSystem": "KIBS (Kawasaki Intelligent anti-lock Brake System) w/ cornering management",
+      "frontWheel": "Cast aluminium 17 × 3.50\"",
+      "rearWheel": "Single-sided swingarm cast aluminium 17 × 6.00\"",
+      "frontTire": "120/70ZR17M/C (58W)",
+      "rearTire": "190/55ZR17M/C (75W)"
+    },
+    "dimensionsWeight": {
+      "lengthMm": 2175,
+      "widthMm": 790,
+      "heightMm": 1260,
+      "wheelbaseMm": 1480,
+      "seatHeightMm": 835,
+      "groundClearanceMm": 130,
+      "weightKg": 268,
+      "weightType": "Curb",
+      "dryWeightKg": null,
+      "seatCapacity": "2 seats"
+    },
+    "telemetry": {
+      "sourceNote": "Interpolated from OEM peak figures (207 hp ram-air @ 11,000 rpm; 137.3 Nm @ 8,500 rpm)",
+      "maxRpm": 12500,
+      "peakPower": {
+        "hp": 207,
+        "rpm": 11000
+      },
+      "peakTorque": {
+        "nm": 137.3,
+        "rpm": 8500
+      },
+      "curvePoints": [
+        {
+          "rpm": 2000,
+          "hp": 25,
+          "nm": 90
+        },
+        {
+          "rpm": 4000,
+          "hp": 60,
+          "nm": 108
+        },
+        {
+          "rpm": 6000,
+          "hp": 106,
+          "nm": 126
+        },
+        {
+          "rpm": 8500,
+          "hp": 164,
+          "nm": 137.3
+        },
+        {
+          "rpm": 10000,
+          "hp": 195,
+          "nm": 134
+        },
+        {
+          "rpm": 11000,
+          "hp": 207,
+          "nm": 128
+        },
+        {
+          "rpm": 12000,
+          "hp": 200,
+          "nm": 118
+        },
+        {
+          "rpm": 12500,
+          "hp": 191,
+          "nm": 109
+        }
+      ]
+    },
+    "hotspots": [
+      {
+        "id": "engine",
+        "xPct": 50,
+        "yPct": 58,
+        "title": "998 cc Balanced Supercharged I4",
+        "specs": [
+          [
+            "Peak Power",
+            "207 hp (210 PS ram air)"
+          ],
+          [
+            "Peak Torque",
+            "137.3 Nm @ 8,500 rpm"
+          ],
+          [
+            "Compression",
+            "11.2:1 efficiency tune"
+          ],
+          [
+            "Shifter",
+            "6-speed dog-ring w/ KQS"
+          ]
+        ]
+      },
+      {
+        "id": "suspension",
+        "xPct": 63,
+        "yPct": 43,
+        "title": "Showa KECS w/ Skyhook EERA",
+        "specs": [
+          [
+            "Front Fork",
+            "43 mm Showa KECS (120 mm)"
+          ],
+          [
+            "Rear Shock",
+            "Uni-Trak Showa KECS (139 mm)"
+          ],
+          [
+            "Radar ARAS",
+            "Bosch Front & Rear Radar"
+          ],
+          [
+            "Cockpit",
+            "6.5\" TFT + Kawasaki SPIN"
+          ]
+        ]
+      },
+      {
+        "id": "brakes",
+        "xPct": 72,
+        "yPct": 65,
+        "title": "Brembo Stylema & KIBS Cornering ABS",
+        "specs": [
+          [
+            "Front Calipers",
+            "Brembo Stylema monobloc 4-piston"
+          ],
+          [
+            "Front Rotors",
+            "Dual 320 mm semi-floating discs"
+          ],
+          [
+            "Rear Brake",
+            "250 mm disc, 2-piston caliper"
+          ],
+          [
+            "Hold Assist",
+            "Vehicle Hold Assist (VHA)"
+          ]
+        ]
+      },
+      {
+        "id": "exhaust",
+        "xPct": 31,
+        "yPct": 68,
+        "title": "ARAS Touring Chassis & Exhaust",
+        "specs": [
+          [
+            "Safety Tech",
+            "ACC, FCW, Blind-Spot Detection"
+          ],
+          [
+            "Lighting",
+            "LED cornering + Auto Hi Beam"
+          ],
+          [
+            "Fuel / Tank",
+            "19.0 L (5.0 US gal)"
+          ],
+          [
+            "Curb Weight",
+            "268 kg (590.9 lb)"
+          ]
+        ]
+      }
+    ],
+    "electronics": [
+      "Bosch Front & Rear Radar ARAS (ACC / FCW / BSD)",
+      "KECS Electronic Suspension w/ Skyhook EERA",
+      "Kawasaki Cornering Management Function (KCMF)",
+      "KTRC Traction & KLCM Launch Control",
+      "KIBS Cornering ABS & Vehicle Hold Assist (VHA)",
+      "6.5-in TFT w/ Kawasaki SPIN Infotainment",
+      "KIPASS Keyless Ignition & TPMS",
+      "LED Cornering Lights & Auto Hi Beam (AHB)"
+    ],
+    "verification": {
+      "modelYear": "2026",
+      "marketSpec": "US / EU Spec",
+      "oemSourceUrl": "https://www.kawasaki.com/en-us/motorcycle/ninja/hypersport/ninja-h2-sx",
+      "notes": "2026 Kawasaki Ninja H2 SX SE ($29,999 US MSRP). Rated at 200 PS static / 210 PS (207 hp) w/ Ram Air @ 11,000 rpm and 137.3 Nm @ 8,500 rpm.",
+      "sources": [
+        "https://www.kawasaki.com/en-us/motorcycle/ninja/hypersport/ninja-h2-sx"
+      ]
+    }
+  }
+]

@@ -1,0 +1,30 @@
+# Python & environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Raw & temporary media / backups
+raw_bikes/
+_backup_pre_v2/
+*.tmp
+*.bak
+
+# Internal AI / workflow artifacts
+.agents/
+.impeccable/
+skills-lock.json
+MISSING_PHOTOS.md
+LOW_RES_PHOTOS.md
+PHOTO_SOURCING_MANIFEST.md
+bikes-data.js
+
+# OS, Editor & logs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.log
+.env
+.env.*

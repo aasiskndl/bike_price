@@ -1,0 +1,362 @@
+/* =========================================================================
+   2-PAGE A4 PORTRAIT PRINT DOSSIER (#print-spec-sheet)
+   Hidden on screen; becomes the sole printed document inside @media print.
+   ========================================================================= */
+
+#print-spec-sheet {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+
+  html,
+  body,
+  body.specs-open {
+    background: #ffffff !important;
+    color: #1d222b !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    overflow: visible !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  #hero-view,
+  #specs-view,
+  #lineup-drawer,
+  #drawer-backdrop,
+  #compare-dialog,
+  #contact-dialog,
+  .drop-overlay,
+  .asset-drop-pill {
+    display: none !important;
+  }
+
+  #print-spec-sheet {
+    display: block !important;
+    width: 190mm;
+    margin: 0 auto;
+    color: #1d222b;
+    font-family: "Albert Sans", Arial, sans-serif;
+    font-size: 7.8pt;
+    line-height: 1.28;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .pd-page-1 {
+    break-after: page;
+    page-break-after: always;
+    display: flex;
+    flex-direction: column;
+    gap: 3mm;
+  }
+
+  .pd-header {
+    background: linear-gradient(135deg, var(--pd-dark, #3d1222) 0%, var(--pd-deep, #1e0810) 100%);
+    color: #ffffff;
+    padding: 3.2mm 4.5mm;
+    border-radius: 1.8mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    break-inside: avoid;
+  }
+
+  .pd-brand {
+    font-size: 10.5pt;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+
+  .pd-brand sup {
+    font-size: 6pt;
+    font-weight: 400;
+  }
+
+  .pd-tag {
+    font-size: 7pt;
+    font-weight: 600;
+    letter-spacing: 0.11em;
+    text-transform: uppercase;
+    opacity: 0.9;
+  }
+
+  .pd-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 4mm;
+    padding-bottom: 1.8mm;
+    border-bottom: 0.3mm solid #d8d5cf;
+    break-inside: avoid;
+  }
+
+  .pd-eyebrow {
+    font-size: 7pt;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #5b5f68;
+  }
+
+  .pd-model {
+    margin-top: 0.8mm;
+    font-size: 18pt;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.04;
+    color: #1d222b;
+  }
+
+  .pd-colorway {
+    margin-top: 1mm;
+    font-size: 7.8pt;
+    color: #4b4f57;
+    display: inline-flex;
+    align-items: center;
+    gap: 1.6mm;
+  }
+
+  .pd-swatch-dot {
+    width: 2.6mm;
+    height: 2.6mm;
+    border-radius: 50%;
+    border: 0.25mm solid rgba(29, 34, 43, 0.25);
+    display: inline-block;
+  }
+
+  .pd-price-col {
+    text-align: right;
+    flex-shrink: 0;
+  }
+
+  .pd-price {
+    font-size: 13pt;
+    font-weight: 600;
+    color: #1d222b;
+    line-height: 1.1;
+  }
+
+  .pd-market {
+    margin-top: 0.8mm;
+    font-size: 6.8pt;
+    color: #5b5f68;
+  }
+
+  .pd-photo-stage {
+    height: 46mm;
+    border-radius: 1.8mm;
+    background: linear-gradient(180deg, #f6f5f2 0%, #eae7e1 100%);
+    border: 0.25mm solid #e2dfd8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5mm 4mm;
+    break-inside: avoid;
+  }
+
+  .pd-bike-img {
+    max-height: 43mm;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+  }
+
+  .pd-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 1.8mm;
+    break-inside: avoid;
+  }
+
+  .pd-metric-cell {
+    background: #f5f4f1;
+    border: 0.25mm solid #dfdcd5;
+    border-radius: 1.4mm;
+    padding: 2mm 2.2mm;
+    break-inside: avoid;
+  }
+
+  .pd-metric-val {
+    font-size: 7.4pt;
+    font-weight: 600;
+    color: #1d222b;
+    line-height: 1.18;
+  }
+
+  .pd-metric-key {
+    margin-top: 0.8mm;
+    font-size: 6.2pt;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #5b5f68;
+  }
+
+  .pd-dyno-box {
+    background: linear-gradient(155deg, var(--pd-dark, #3d1222) 0%, var(--pd-deep, #1e0810) 100%);
+    color: #ffffff;
+    border-radius: 1.8mm;
+    padding: 2.2mm 3.5mm;
+    height: 43mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    break-inside: avoid;
+  }
+
+  .pd-dyno-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 7pt;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .pd-dyno-svg-wrap {
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    min-height: 0;
+  }
+
+  .pd-dyno-svg-wrap svg {
+    width: 100%;
+    height: 33mm;
+    display: block;
+  }
+
+  .pd-dyno-note {
+    font-size: 6.2pt;
+    color: rgba(255, 255, 255, 0.72);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .pd-p1-tables {
+    display: grid;
+    grid-template-columns: 1.18fr 0.82fr;
+    gap: 4.5mm;
+    align-items: start;
+  }
+
+  .pd-page-2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 274mm;
+  }
+
+  .pd-p2-top {
+    display: flex;
+    flex-direction: column;
+    gap: 3.5mm;
+  }
+
+  .pd-p2-subhead {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1.8mm;
+    border-bottom: 0.35mm solid #1d222b;
+    font-size: 7.4pt;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #1d222b;
+    break-inside: avoid;
+  }
+
+  .pd-p2-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5.5mm;
+    align-items: start;
+  }
+
+  .pd-p2-col {
+    display: flex;
+    flex-direction: column;
+    gap: 4.5mm;
+  }
+
+  .pd-sec {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .pd-sec-title {
+    font-size: 7.2pt;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #1d222b;
+    padding-bottom: 1.2mm;
+    border-bottom: 0.35mm solid #1d222b;
+    margin-bottom: 1mm;
+  }
+
+  .pd-rows {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .pd-row {
+    display: grid;
+    grid-template-columns: 36% minmax(0, 1fr);
+    gap: 2.5mm;
+    padding: 0.95mm 0;
+    border-bottom: 0.2mm solid #e2dfd8;
+    font-size: 7.3pt;
+    line-height: 1.26;
+    break-inside: avoid;
+  }
+
+  .pd-row:last-child {
+    border-bottom: 0;
+  }
+
+  .pd-key {
+    color: #5b5f68;
+    font-weight: 500;
+  }
+
+  .pd-val {
+    color: #1d222b;
+    font-weight: 500;
+  }
+
+  .pd-footer {
+    border-top: 0.35mm solid #c8c4bc;
+    padding-top: 2.8mm;
+    margin-top: 4mm;
+    font-size: 6.8pt;
+    line-height: 1.38;
+    color: #4b4f57;
+    display: flex;
+    flex-direction: column;
+    gap: 1mm;
+    break-inside: avoid;
+  }
+
+  .pd-footer strong {
+    color: #1d222b;
+  }
+
+  .pd-footer-urls {
+    color: #1d222b;
+    word-break: break-all;
+  }
+}

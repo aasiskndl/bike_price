@@ -1,0 +1,28 @@
+{
+  "siteBrand": "APEX SPECS",
+  "schemaVersion": 2,
+  "maxStagePlaylist": 12,
+  "webglWindowSize": 5,
+  "categories": [
+    {
+      "id": "hypersport",
+      "label": "Hypersport",
+      "file": "./data/hypersport.json"
+    },
+    {
+      "id": "superbikes",
+      "label": "Superbikes",
+      "file": "./data/superbikes.json"
+    },
+    {
+      "id": "hypernakeds",
+      "label": "Hyper-Nakeds",
+      "file": "./data/hypernakeds.json"
+    },
+    {
+      "id": "exotics",
+      "label": "Exotics & Track-Only",
+      "file": "./data/exotics.json"
+    }
+  ]
+}
