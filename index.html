@@ -29,10 +29,33 @@
   <link rel="preload" href="./assets/bikes/ducati-panigale-v4-r.webp" as="image" type="image/webp">
   <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./loader.css">
   <link rel="stylesheet" href="./specs-editorial.css">
   <link rel="stylesheet" href="./print-dossier.css">
 </head>
 <body>
+  <!-- STUDIO LOADER (exits automatically once stage & fonts hydrate behind it) -->
+  <div class="app-loader" id="app-loader" role="status" aria-live="polite" aria-label="Loading APEX SPECS">
+    <div class="loader-head">
+      <p class="loader-brand">APEX SPECS<sup>®</sup></p>
+    </div>
+    <div class="loader-telemetry">
+      <div class="loader-meta-row">
+        <p class="loader-status" id="loader-status">Loading studio stage</p>
+        <div class="loader-counter" aria-hidden="true">
+          <span id="loader-pct">00</span><span class="loader-counter-sym">%</span>
+        </div>
+      </div>
+      <div class="loader-track" aria-hidden="true">
+        <div class="loader-fill" id="loader-fill"></div>
+      </div>
+      <div class="loader-scale" aria-hidden="true">
+        <span>00</span><span>25</span><span>50</span><span>75</span><span>100</span>
+      </div>
+    </div>
+  </div>
+  <script src="./loader.js"></script>
+
   <!-- VIEW 1: INTERACTIVE WEBGL CAROUSEL HERO -->
   <main class="hero pending" id="hero-view" aria-roledescription="carousel" aria-label="Hypersport motorcycle showcase">
     <div class="dots" aria-hidden="true"></div>
